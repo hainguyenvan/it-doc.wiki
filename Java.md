@@ -1,0 +1,34 @@
+## JAVA
+
+### 1.Hướng dẫn cài đặt java
++ Downloads java tại:
+```
+http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+```
++ Tạo một foler "jvm"
+```
+sudo mkdir /usr/lib/jvm/
+```
++ Di chuyển vào thư mục vừa downloads và chạy câu lệnh sau:
+```
+sudo mv jdk1.7.0_x/ /usr/lib/jvm/jdk1.7.0_x
+```
++ Cài đặt java
+```
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_x/jre/bin/java 0
+```
++ Xét đường dẫn java 
+```
+su -
+nano /etc/environment
+```
++ Kiểm tra version java 
+```
+java -version
+```
++ Kiểm tra đường dẫn java 
+```
+echo $JAVA_HOME
+```
+
+
