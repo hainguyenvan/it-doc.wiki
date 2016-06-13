@@ -158,7 +158,7 @@ tutorialspoint
 ```
 + Phương thức drop() sẽ trả về true, nếu Collection đã chọn bị xóa thành công, nếu không, nó sẽ trả về false.
 
-#### Kieu du lieu trong mongodb
+#### Kiểu dữ liệu trong mongodb
 + MongoDB hỗ trợ nhiều kiểu dữ liệu được liệt kê dưới đây:
   + Chuỗi: Đây là kiểu dữ liệu được sử dụng phổ biến nhất để lưu giữ dữ liệu. Chuỗi trong MongoDB phải là UTF-8 hợp lệ.
   + Số nguyên: Kiểu dữ liệu này được sử dụng để lưu một giá trị số. Số nguyên có thể là 32 bit hoặc 64 bit phụ thuộc vào Server của bạn.
