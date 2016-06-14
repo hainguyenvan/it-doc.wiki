@@ -67,4 +67,5 @@ docker rmi -f {image_id}
 
 ### 3.Tham khảo
 + http://blog.appconus.com/2016/04/17/docker-cho-nguoi-moi-bat-dau-p2/
++ https://docs.docker.com/engine/reference/builder/
 
