@@ -16,3 +16,53 @@ sudo apt-get install -y docker-engine
 ```
 docker --version
 ```
+
+### 2.Một số lệnh trên docker
++ Hiển thị những images trên máy
+```
+docker images
+```
++ Liệt kê những container đang chạy 
+```
+docker ps
+```
++ Lệnh liệt kê tất cả các container đang chạy và các container chạy ẩn
+```
+docker ps -a
+```
++ Lệnh tải một image về máy
+```
+docker pull NAME:TAG
+```
++ Tạo một container và chạy nó 
+```
+docker run NAME:TAG
+```
++ Truy cập vào terminal của máy ảo docker
+```
+docker run -it NAME:TAG /bin/bash
+```
++ Container đã stop rồi vẫn có thể chạy lại được
+```
+docker start -a {container_id}
+```
++ Xóa 1 container
+```
+docker rm {container_id}
+```
++ Xóa tất cả các container đã dừng
+```
+docker rm `docker ps --no-trunc -aq`
+```
++ Xóa một container đang chạy
+```
+docker rm -f {container_id} 
+```
++ Xóa một image 
+```
+docker rmi {image_id}
+or
+docker rmi -f {image_id}
+```
+
+
