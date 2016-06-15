@@ -318,6 +318,12 @@ db.COLLECTION_NAME.find().sort({KEY:1})
 ```
 db.COLLECTION_NAME.ensureIndex({KEY:1})
 ```
+3.Một số lệnh với robomongo
++ Lệnh điếm số bản ghi trong mongo
+```
+db.getCollection('webpage').count()
+```
+
 
 
 
