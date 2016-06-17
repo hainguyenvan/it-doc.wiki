@@ -1,5 +1,27 @@
 ## Docker
-### 1.Hướng dẫn cài đặt docker(Ubuntu 16.04)
+### 1.Kiến trúc của docker
+#### Tìm hiểu docker
++ Docker là một nền tảng mã nguồn mở giúp cho các developing triển khai được ứng dụng của mình mà không cần quan tâm đến phần cứng
++ Docker chạy trực tiếp trên nhân của máy tính vật lý,giúp quản lý và deploy ứng dụng
++ Docker chạy các ứng dụng một cách độc lập,thống nhất
+
+#### Các thành phần chính của docker
++ Docker có 2 thành phần chính là : 
+  + Docker egine :là thành chính để đóng gói các ứng dụng
+  + Docker hub :là dịch vụ cloud để chia sẻ ứng dụng và tự động hóa chuỗi các công việc liên tục, có thể thao tác pull/push với các images
+
+#### Kiến trúc của docker
++ Docker sử dụng một kiến trúc client-server.Docker client và Docker daemon có thể chạy trên cùng một hệ thống, hoặc cũng có thể kết nối một client Docker một daemon Docker từ xa. Các client Docker và daemon giao tiếp thông qua sockets hoặc thông qua một API RESTful
+![](https://docs.docker.com/engine/article-img/architecture.svg)
++ Docker daemon
++ Docker client
++ Docker images :là một "read-only template"
++ Docker registries : Là kho chứa images. Người dùng có thể tạo ra các images của mình và tải lên đây hoặc tải về các images được chia sẻ
++ Docker container : hoạt động giống như một thư mục (directory), chứa tất cả những thứ cần thiết để một ứng dụng có thể chạy được. Mỗi một docker container được tạo ra từ một docker image. Các thao tác với một container : chạy, bật, dừng, di chuyển, và xóa
++ Dockerfile : là một file chứa tập hợp các lệnh để Docker có thể đọc và thực hiện để đóng gói một image theo yêu cầu người dùng
++ Orchestration : là các công cụ, dịch vụ dùng để điều phối và quản lý nhiều containers sao cho chúng làm việc hiệu quả nhất
+
+### 2.Hướng dẫn cài đặt docker(Ubuntu 16.04)
 + Cập nhật các package
 ```
 sudo apt-get update
@@ -16,8 +38,7 @@ sudo apt-get install -y docker-engine
 ```
 docker --version
 ```
-
-### 2.Một số lệnh trên docker
+### 3.Một số lệnh trên docker
 + Hiển thị những images trên máy
 ```
 docker images
@@ -64,6 +85,8 @@ docker rmi {image_id}
 or
 docker rmi -f {image_id}
 ```
+### 4.Hướng dẫn sử dụng docker
+
 
 ### 4.Build image 
 
