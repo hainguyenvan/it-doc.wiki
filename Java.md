@@ -30,5 +30,7 @@ java -version
 ```
 echo $JAVA_HOME
 ```
+### 2.Gradle trong Java
+
 
 
