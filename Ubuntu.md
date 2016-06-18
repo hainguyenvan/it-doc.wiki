@@ -1,0 +1,14 @@
+# Ubuntu
+### 1.Mốt số lệnh cơ bản trên Ubuntu
++ Lệnh kiểm tra version Ubuntu
+```
+lsb_release -a
+```
++ Lệnh gửi file nên server 
+```
+rsync -avz -e 'ssh' /home/rombk/Downloads/fianlconfignutch/finalnucthconfig mvs@192.168.0.171:/home/mvs/Downloads/crawler
+```
++ Lệnh ssh nên server
+```
+ssh USER_NAME@IP
+```
