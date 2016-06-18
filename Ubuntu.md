@@ -21,3 +21,7 @@ tar -xvzf FILE_NAME
 sudo apt-get install unzip
 unzip file.zip
 ```
++ Hướng dẫn tạo một screen
+```
+screen -S NAME_SCREEN
+```
