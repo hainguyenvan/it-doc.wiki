@@ -16,3 +16,8 @@ ssh USER_NAME@IP
 ```
 tar -xvzf FILE_NAME
 ```
++ Lệnh giải nén file .zip 
+```
+sudo apt-get install unzip
+unzip file.zip
+```
