@@ -324,7 +324,7 @@ db.COLLECTION_NAME.ensureIndex({KEY:1})
 db.getCollection('webpage').count()
 ```
 
-#### Link tham khảo
+#### 4.Link tham khảo
 + Lỗi cài đặt mongo khi 
   + http://askubuntu.com/questions/536875/error-in-installing-mongo-in-virtual-machine
 
