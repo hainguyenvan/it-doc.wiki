@@ -12,3 +12,7 @@ rsync -avz -e 'ssh' /home/rombk/Downloads/fianlconfignutch/finalnucthconfig mvs@
 ```
 ssh USER_NAME@IP
 ```
++ Lệnh giải nén file tar.gz
+```
+tar -xvzf FILE_NAME
+```
