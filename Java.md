@@ -1,5 +1,3 @@
-## JAVA
-
 ### 1.Hướng dẫn cài đặt java
 + Downloads java tại:
 ```
