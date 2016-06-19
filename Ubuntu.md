@@ -1,4 +1,3 @@
-# Ubuntu
 ### 1.Mốt số lệnh cơ bản trên Ubuntu
 + Lệnh kiểm tra version Ubuntu
 ```
