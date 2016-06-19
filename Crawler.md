@@ -14,8 +14,12 @@
   + Những thuận lợi
   + Ngôn ngữ và nền tảng phát triển
   + Cơ sở dữ liệu
-
+ 
 ##### 2.1 ASPSeek(http://www.odin.com/)
++ Các công cụ ASPseek gồm một robot lập chỉ mục, một hệ thống search daemon, và hệ thống tìm kiếm CGI.
++ ASPseek là một công cụ lỗi thời và nó không phải là một sự lựa chọn tốt vì nó không có khả năng mở rộng cho việc thu thập dữ liệu của nhiều web site và nên tảng lưu trữ dữ liệu là trên một cơ sở dữ liệu có quan hệ
++ ASPseek nó hỗ trợ phân tích cú pháp Exter-nal.
+
 
 
 #### 3.Tham khảo
