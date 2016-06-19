@@ -1,4 +1,3 @@
-## Docker
 ### 1.Kiến trúc của docker
 #### Tìm hiểu docker
 + Docker là một nền tảng mã nguồn mở giúp cho các developing triển khai được ứng dụng của mình mà không cần quan tâm đến phần cứng
