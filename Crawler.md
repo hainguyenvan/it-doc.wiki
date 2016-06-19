@@ -15,7 +15,8 @@
   + Ngôn ngữ và nền tảng phát triển
   + Cơ sở dữ liệu
 
-##### 2.1 ASPSeek
+##### 2.1 ASPSeek(http://www.odin.com/)
+
 
 #### 3.Tham khảo
 + Một bài viết trên một số trang 
