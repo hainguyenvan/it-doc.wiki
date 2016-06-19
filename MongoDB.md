@@ -1,5 +1,3 @@
-# MONGODB 
-
 ## 1.Hướng dẫn cài đặt mongo(Ubuntu 15.04) 
 + Cài đặt mongoDB
 ```
