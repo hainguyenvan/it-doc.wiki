@@ -67,6 +67,8 @@ sudo npm install -g devtool
 devtool app.js
 ```
 + Ngoài ra cũng có thể debug bằng "WebStorm"
+  + https://www.jetbrains.com/webstorm/download/download-thanks.html
+
 
 
 
