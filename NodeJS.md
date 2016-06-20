@@ -69,6 +69,29 @@ devtool app.js
 + Ngoài ra cũng có thể debug bằng "WebStorm"
   + https://www.jetbrains.com/webstorm/download/download-thanks.html
 
+### 5.NodeJs command line
++ Chạy câu lênh sau để vào command line của NodeJs
+```
+node
+```
++ Code command line 
+```
+>1+1
+```
+
+### 5.Quản lý gói với "npm"
++ Cài đặt "npm"
+```
+sudo npm install npm -g
+```
++ Kiểm tra phiên bản "npm"
+```
+npm -v
+```
+
+
+
+
 
 
 
