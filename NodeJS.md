@@ -18,4 +18,48 @@ node -v
 npm -v
 ```
 
+### 3.Tạo một ứng dụng "Hello Word"
+#### Tạo một ứng dụng "Hello Word" đầu tiên
++ Tạo một file "main.js" có nội dung như sau:
+```
+console.log("Demo NodeJs");
+```
++ Chạy ứng dụng NodeJs
+```
+cd ROOT/main.js
+node main.js
+```
+#### Tạo Server
++ Tạo một file "http.js" có nội dung sau
+``` 
+//Khai báo giao thức
+var http = require("http");
+http.createServer(function (request, response) {
+   // Send the HTTP header 
+   // HTTP Status: 200 : OK
+   // Content Type: text/plain
+   response.writeHead(200, {'Content-Type': 'text/plain'});
+   // Send the response body as "Hello World"
+   response.end('Hello World\n');
+   //Mở cổng 8081 để cho clinet kết nối
+}).listen(8081);
+// Console will print the message
+console.log('Server running at http://127.0.0.1:8081/');
+```
++ Chạy file "http.js"
+```
+cd ROOT/http.js
+node http.js
+```
++ Kiểm tra trên trình duyệt với địa chỉ trên
+```
+http://127.0.0.1:8081/
+```
+
+
+
+
+
+### Tham khảo
++ http://www.tutorialspoint.com/nodejs
 
