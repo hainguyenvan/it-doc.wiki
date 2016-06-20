@@ -69,6 +69,22 @@ devtool app.js
 + Ngoài ra cũng có thể debug bằng "WebStorm"
   + https://www.jetbrains.com/webstorm/download/download-thanks.html
 
++ Debug bằng temianl trên Ubuntu
+  + Chạy câu lện sau để debug
+```
+node debug myscript.js
+```
+  + Chạy đến dòng tiếp theo 
+```
+debug> next
+```
+  + Truy nhập biến 
+```
+debug> repl
+```
+
+
+
 ### 5.NodeJs command line
 + Chạy câu lênh sau để vào command line của NodeJs
 ```
