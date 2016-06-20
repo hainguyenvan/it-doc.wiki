@@ -29,7 +29,7 @@ console.log("Demo NodeJs");
 cd ROOT/main.js
 node main.js
 ```
-#### Tạo Server
+#### Tạo Server với NodeJs
 + Tạo một file "http.js" có nội dung sau
 ``` 
 //Khai báo giao thức
@@ -55,6 +55,21 @@ node http.js
 ```
 http://127.0.0.1:8081/
 ```
+
+### 4.Debug NodeJs
++ https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
++ Cài đặt đặt "devtool"
+```
+sudo npm install -g devtool
+```
++ Debug NodeJs
+```
+devtool app.js
+```
++ Ngoài ra cũng có thể debug bằng "WebStorm"
+
+
+
 
 
 
