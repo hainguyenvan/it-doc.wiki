@@ -79,7 +79,7 @@ node
 >1+1
 ```
 
-### 5.Quản lý gói với "npm"
+### 6.Quản lý gói với "npm"
 + Cài đặt "npm"
 ```
 sudo npm install npm -g
