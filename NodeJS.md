@@ -1,5 +1,7 @@
 ### 1.Giới thiệu NodeJS
-
++ Node.js là một Framework mạnh mẽ dựa trên nền tảng Google Chrome Javascript V8 Engine.
++ Node.js được dùng để phát triển các ứng dụng hướng nhiều đến I/O trên nền tảng web như Video Streaming Site, các ứng dụng Single-page App hay các ứng dụng web khác.
++ Node.js hoàn toàn mã nguồn mở, miễn phí và được sử dụng bởi hàng ngàn lập trình viên trên toàn thế giới.
 
 ### 2.Cài đặt NodeJS
 #### Ubuntu
