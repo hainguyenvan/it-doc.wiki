@@ -58,6 +58,8 @@ http://127.0.0.1:8081/
 
 ### 4.Debug NodeJs
 + https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
++ https://nodejs.org/api/debugger.html
+#### 4.1.Debug NodeJs bằng devtool
 + Cài đặt đặt "devtool"
 ```
 sudo npm install -g devtool
@@ -66,22 +68,28 @@ sudo npm install -g devtool
 ```
 devtool app.js
 ```
+#### 4.2.Debug bằng "WebStorm"
 + Ngoài ra cũng có thể debug bằng "WebStorm"
   + https://www.jetbrains.com/webstorm/download/download-thanks.html
 
-+ Debug bằng temianl trên Ubuntu
-  + Chạy câu lện sau để debug
+#### 4.3.Debug bằng teminal trên Ubuntu
++ Chạy câu lện sau để debug
 ```
 node debug myscript.js
 ```
-  + Chạy đến dòng tiếp theo 
++ Chạy đến dòng tiếp theo 
 ```
 debug> next
 ```
-  + Truy nhập biến 
++ Truy nhập biến 
 ```
 debug> repl
 ```
++ setBreakpoint()
+```
+sb(THAM_SO_1,THAM_SO_2)
+```
+
 
 
 
