@@ -32,7 +32,10 @@ sudo rm -rf folderName
 ```
 sudo ufw disable
 ```
-
++ Kiểm tra mở port trên Ubuntu
+```
+netstat -tulnp | grep PORT
+```
 
 
 
