@@ -25,10 +25,6 @@ cd MONGOCLIENT_ROOT
 meteor --port 3000
 ```
 
-### 2.Tham khảo
-+ https://github.com/rsercano/mongoclient
-+ https://github.com/rsercano/mongoclient/wiki
-
 #### Cài đặt bằng docker
 + Pull image về máy 
 ```
@@ -38,3 +34,8 @@ docker pull mongoclient/mongoclient
 ```
 docker run -d -p 3000:3000 mongoclient/mongoclient
 ```
+
+### 2.Tham khảo
++ https://github.com/rsercano/mongoclient
++ https://github.com/rsercano/mongoclient/wiki
+
