@@ -61,7 +61,7 @@ docker run NAME:TAG
 ```
 + Truy cập vào terminal của máy ảo docker
 ```
-docker run -it NAME:TAG /bin/bash
+docker exec -i -t CONTAINER_ID /bin/bash
 ```
 + Container đã stop rồi vẫn có thể chạy lại được
 ```
