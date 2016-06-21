@@ -105,8 +105,50 @@ docker inspect <container id> | grep IPA
 ### 4.Hướng dẫn sử dụng docker
 
 
-### 5.Build image 
+### 5.Build một docker-compose
++ Các thành phần của một docker-compose
+  + docker-compose.yml
+    + app-1/
+       + app/
+       + file-1
+       + file-2
+       + Dockerfile
+       + run.sh
++ Xét hostname
+```
+hostname: mongo.io 
+```
++ Volumes data
+```
+volumes:                                            
+       - ./data/mongo:/data/db
+```
++ File "docker-compose.yml"
+```
+version: "2"
 
+services:
+  mongo.io:
+    build: ./mongo-2.6/.
+    hostname: mongo.io 
+    volumes:                                            
+       - ./data/mongo:/data/db
+  nutch:
+    build: ./nutch-2.3/.
+    command: 'bash run.sh'
+```
++ Build một docker-compose
+```
+docker-compose build
+```
++ Xóa cache 
+```
+docker-compose build --no-cache
+```
++ Run docker-compose
+```
+docker-compose up
+```
 
 ### 6.Tham khảo
 + http://blog.appconus.com/2016/04/17/docker-cho-nguoi-moi-bat-dau-p2/
