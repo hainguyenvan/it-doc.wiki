@@ -34,7 +34,10 @@ docker pull mongoclient/mongoclient
 ```
 docker run -d -p 3000:3000 mongoclient/mongoclient
 ```
-
++ Chạy câu lênh trên trình duyệt
+```
+http://localhost:3000/mongoclient
+```
 ### 2.Tham khảo
 + https://github.com/rsercano/mongoclient
 + https://github.com/rsercano/mongoclient/wiki
