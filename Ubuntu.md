@@ -28,6 +28,11 @@ screen -S NAME_SCREEN
 ```
 sudo rm -rf folderName
 ```
++ Tắt tường lửả trên Ubuntu
+```
+sudo ufw disable
+```
+
 
 
 
