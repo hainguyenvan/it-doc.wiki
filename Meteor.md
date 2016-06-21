@@ -1,4 +1,5 @@
 ### 1.Cài đặt meteor
+#### Cài đặt trực tiếp trên máy
 + Chạy câu lệnh sau 
 ```
 curl https://install.meteor.com/ | sh
@@ -28,3 +29,12 @@ meteor --port 3000
 + https://github.com/rsercano/mongoclient
 + https://github.com/rsercano/mongoclient/wiki
 
+#### Cài đặt bằng docker
++ Pull image về máy 
+```
+docker pull mongoclient/mongoclient
+```
++ Run image
+```
+docker run -d -p 3000:3000 mongoclient/mongoclient
+```
