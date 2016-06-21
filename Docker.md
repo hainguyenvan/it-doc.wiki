@@ -21,6 +21,7 @@
 + Orchestration : là các công cụ, dịch vụ dùng để điều phối và quản lý nhiều containers sao cho chúng làm việc hiệu quả nhất
 
 ### 2.Hướng dẫn cài đặt docker(Ubuntu 16.04)
++ Tham khảo :https://docs.docker.com/engine/installation/linux/ubuntulinux/
 + Cập nhật các package
 ```
 sudo apt-get update
