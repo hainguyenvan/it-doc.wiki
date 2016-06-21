@@ -85,13 +85,18 @@ docker rmi {image_id}
 or
 docker rmi -f {image_id}
 ```
++ Xem ip của image
+```
+docker inspect <container id> | grep IPA
+```
+
 ### 4.Hướng dẫn sử dụng docker
 
 
-### 4.Build image 
+### 5.Build image 
 
 
-### 3.Tham khảo
+### 6.Tham khảo
 + http://blog.appconus.com/2016/04/17/docker-cho-nguoi-moi-bat-dau-p2/
 + https://docs.docker.com/engine/reference/builder/
 + http://labs.septeni-technology.jp/technote/gioi-thieu-docker/
