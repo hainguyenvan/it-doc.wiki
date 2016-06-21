@@ -37,5 +37,18 @@ sudo ufw disable
 netstat -tulnp | grep PORT
 ```
 
+### 2.Cài đặt subline text trên ubuntu
++ Cài đặt Sublime-Text-2
+```
+sudo add-apt-repository ppa:webupd8team/sublime-text-2
+sudo apt-get update
+sudo apt-get install sublime-text
+```
++ Cài đặt Sublime-Text-3
+```
+sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo apt-get update
+sudo apt-get install sublime-text-installer
+```
 
 
