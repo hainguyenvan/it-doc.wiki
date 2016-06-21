@@ -24,3 +24,10 @@ unzip file.zip
 ```
 screen -S NAME_SCREEN
 ```
++ Lệnh xóa thư mục 
+```
+sudo rm -rf folderName
+```
+
+
+
