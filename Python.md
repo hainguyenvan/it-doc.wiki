@@ -12,11 +12,36 @@ sudo apt-get install python2.7
 python --version
 ```
 
-### 2.Chuowng trình "Hello Word"
+### 2.Chương trình "Hello Word"
 + Chạy câu lệnh sau 
 ```
 python
 a="Hello Python"
 a
 ```
+
+### 3.Cú pháp của python
+#### Khia báo biến 
+```
+a = 1
+a = 1
+
+a = 'Hello World'
+
+a = [1, 2, 3]
+
+a = [1.2,'Hello', 2,'W']
+```
+#### Toán tử số học 
++ Phép cộng : +
++ Phép nhân : *
++ Phép chia : /
++ Phép trừ : -
++ Phép chia lấy phần dư : %
+
+#### Boolean và toán tử logic
++ Giá trị đúng và sai tương ứng là **TRUE** và **FALSE**
++ **and** phép tính logic và (**AND**)
++ **or** phép tính logic hoặc (**OR**)
++ Một số phép so sánh thông thường như < (bé hơn), <= (bé hơn hoặc bằng), > (lớn hơn), >= (lớn hơn hoặc bằng), == (bằng), != (khác) để so sánh 2 giá trị.
 
