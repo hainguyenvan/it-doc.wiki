@@ -129,11 +129,13 @@ paragraph = """This is line 1
 This is line 2
 This is line 3"""
 ```
+
 #### Nối chuỗi 
 + Có thể tạo một chuỗi dài từ việc nối các chuỗi lại theo cú pháp:
 ```
 str = str1 + " " + str2
 ```
+
 #### Trích xuất chuỗi con 
 + Có thể tạo các chuỗi con thông qua toán tử lấy khoản [start:end] (range). Mặc định start là từ vị trí đầu chuỗi ( 0 ) và end là đến vị trí cuối chuỗi. 
 + **Ví dụ:**
