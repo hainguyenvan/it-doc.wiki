@@ -18,6 +18,41 @@ conda --version
 ```
 
 ### 2.Một số câu lênh trên conda
+#### Lệnh quản lý trên conda
++ Kiểm tra version hiện tại đang làm việc của conda
+```
+conda --version
+```
++ Cập nhật version hiện tại
+```
+conda update conda
+Proceed ([y]/n)? y
+```
+#### Lệnh về environments
++ Tạo một environments
+```
+ conda create --name test_python3 python=3
+```
++ Chuyển environments
+```
+source activate test_python3
+```
++ Kiểm tra environments đang làm việc 
+```
+conda info --envs
+```
++ Chuyển về  environments mặc định(root)
+```
+source deactivate
+```
++ Xóa một environments 
+```
+conda remove --name test_python3 --all
+```
+
+
+
+
 
 
 
