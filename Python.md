@@ -229,6 +229,7 @@ print numbers[:2]
 (Hiển thị ['a','b'])
 print numbers[-2:]
 (Hiển thị ['c','d'])
+```
 
 #### Xóa một phần tử của mảng 
 + Có thể xóa một phần tử thông qua toán tử del . Thứ tự của các phần tử sẽ dịch chuyển tùy vào vị trí của phần tử bị xóa. 
