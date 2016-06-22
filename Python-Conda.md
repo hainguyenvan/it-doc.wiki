@@ -49,13 +49,28 @@ source deactivate
 ```
 conda remove --name test_python3 --all
 ```
+#### Lệnh quản lý packages
++ Hiển thị các gói trên một environments
+```
+conda list
+```
++ Tìm kiếm một packages
+```
+conda search beautifulsoup4
+```
++ Cài một package mới 
+```
+conda install --name bunnies beautifulsoup4
+```
 
-
-
-
+#### Ghỡ bỏ Anaconda
+```
+rm -rf ~/miniconda OR  rm -rf ~/anaconda
+```
 
 
 
 ### 3.Tham khảo
 + http://conda.pydata.org/docs/download.html
++ Packages Anaconda : https://anaconda.org/
 
