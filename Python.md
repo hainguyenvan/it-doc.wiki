@@ -44,4 +44,17 @@ a = [1.2,'Hello', 2,'W']
 + **and** phép tính logic và (**AND**)
 + **or** phép tính logic hoặc (**OR**)
 + Một số phép so sánh thông thường như < (bé hơn), <= (bé hơn hoặc bằng), > (lớn hơn), >= (lớn hơn hoặc bằng), == (bằng), != (khác) để so sánh 2 giá trị.
++ Hỗ trợ một số dạng kép 
+```
+x = 2
+1 < x < 3 # True
+10 < x < 20 # False
+3 > x <= 2 # True
+2 == x < 4 # True
+```
++ Toán tử kiểm tra phần tử trong một tập hợp: - **in** kiểm tra có tồn tại - **not in** kiểm không tồn tại
+```
+'good' in 'this is a greate example' # False
+'good' not in 'this is a greate example' # True
+```
 
