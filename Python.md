@@ -58,3 +58,32 @@ x = 2
 'good' not in 'this is a greate example' # True
 ```
 
+### 4.Cấu trúc điều khiển 
+#### Cấu trúc if ... else if....
+```
+if condition1 :
+   indentedStatementBlockForTrueCondition1
+elif condition2 :
+   indentedStatementBlockForFirstTrueCondition2
+elif condition3 :
+   indentedStatementBlockForFirstTrueCondition3
+elif condition4 :
+   indentedStatementBlockForFirstTrueCondition4
+else:
+   indentedStatementBlockForEachConditionFalse
+```
+
+#### Switch...case
++ Python không có cấu trúc **switch ...case**
+
+#### For...in
+```
+for iterating_var in sequence:
+   statements(s)
+```
+#### While
+```
+while expression:
+  statement(s)
+```
+
