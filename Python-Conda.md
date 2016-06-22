@@ -58,19 +58,31 @@ conda list
 ```
 conda search beautifulsoup4
 ```
-+ Cài một package mới 
++ Cài một package 
 ```
-conda install --name bunnies beautifulsoup4
+conda install beautifulsoup4
 ```
 
 #### Ghỡ bỏ Anaconda
 ```
 rm -rf ~/miniconda OR  rm -rf ~/anaconda
 ```
+### 3.Export environment ra file
++ http://stackoverflow.com/questions/18640305/how-do-i-keep-track-of-pip-installed-packages-in-an-anaconda-conda-environment
++ Chay câu lênh sau 
+```
+conda env export --name test > environment.yml
+```
++ Import environment file
+```
+conda env create -f path/to/environment.yml
+```
 
 
 
-### 3.Tham khảo
+### 4.Build một package
+
+### 5.Tham khảo
 + http://conda.pydata.org/docs/download.html
 + Packages Anaconda : https://anaconda.org/
 
