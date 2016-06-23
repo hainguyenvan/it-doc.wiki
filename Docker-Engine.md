@@ -94,6 +94,11 @@ CMD /usr/games/fortune -a | cowsay
 ```
   + **RUN** chạy các câu lệnh 
 + Lưu file "Dockerfile" lại
++ Build image
+```
+docker build -t docker-whale .
+```
+
 
 
 #### Một số lệnh với docker
