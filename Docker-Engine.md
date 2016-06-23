@@ -62,7 +62,19 @@ $ rm -rf /var/lib/docker
 $ sudo curl -L https://github.com/docker/compose/releases/download/1.6.2/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
 $ sudo chmod +x /usr/local/bin/docker-compose
 $ docker-compose --version
+or 
+$ docker version
 ```
+
+### 2.Docker 
+#### Tạo ứng dựng hello với docker
++ Chạy ứng dụng hello world
+```
+$ docker run hello-world
+```
+
+
+
 
 
 
