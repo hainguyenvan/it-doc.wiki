@@ -72,6 +72,50 @@ $ docker version
 ```
 $ docker run hello-world
 ```
+#### Hướng dẫn build một image 
++ Tạo một thư mục "mydockerbuild"
+```
+$ mkdir mydockerbuild
+$ cd mydockerbuild
+```
++ Tạo tạo file "Dockerfile"
+```
+$ touch Dockerfile
+```
++ Thêm nội dung vào file "Dockerfile"
+```
+FROM docker/whalesay:latest
+```
+  + **FROM** nền tảng để build một image
++ Thêm nội dung vào file "Dockerfile"
+```
+RUN apt-get -y update && apt-get install -y fortunes
+CMD /usr/games/fortune -a | cowsay
+```
+  + **RUN** chạy các câu lệnh 
++ Lưu file "Dockerfile" lại
+
+
+#### Một số lệnh với docker
++ Hiển thị toàn bộ các container đang chạy 
+```
+$ docker ps -a
+or
+$ docker ps 
+```
++ Xóa một container đang chạy 
+```
+$ docker rm -f CONTAINER_ID 
+```
++ Hiển thị các images  
+```
+docker images 
+```
++ Push một images từ trên docker hub về máy 
+```
+$ docker push NAME_IMAGE:TAG
+```
+
 
 
 
