@@ -87,12 +87,14 @@ $ touch Dockerfile
 FROM docker/whalesay:latest
 ```
   + **FROM** nền tảng để build một image
+
 + Thêm nội dung vào file "Dockerfile"
 ```
 RUN apt-get -y update && apt-get install -y fortunes
 CMD /usr/games/fortune -a | cowsay
 ```
   + **RUN** chạy các câu lệnh 
+
 + Lưu file "Dockerfile" lại
 + Build image
 ```
