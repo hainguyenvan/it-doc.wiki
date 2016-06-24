@@ -134,6 +134,16 @@ CMD /usr/games/fortune -a | cowsay
 docker build -t docker-whale .
 ```
 
+### 4.Docker image
+#### 4.1.Nội dung của một Dockerfile
++ **FROM** nền tảng build image
++ **RUN** Thực thi các câu lệnh
++ **CMD ["mongod"]** chạy ứng dụng của bạn 
++ **EXPOSE** mở port khi chạy một image
++ **ENV** thêm biến môi trường
++ **ADD** và **COPY** copy file từ máy thật vào máy ảo 
++ **VOLUME** copy data từ máy ảo ra máy thật khi nào chạy thì loat data từ máy thật 
+
 
 
 
