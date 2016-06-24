@@ -91,6 +91,15 @@ docker images
 ```
 $ docker push NAME_IMAGE:TAG
 ```
++ Di chuyển vào máy ảo docker 
+```
+$ docker run -t -i ubuntu /bin/bash
+```
+   + **docker run** chạy một container
+   + **-t** truy cập vào teminal 
+   + **-i** image 
+   + **ubuntu** chạy image ubuntu
+   + **/bin/bash** truy cập vào teminal của máy ảo
 
 ### 3.Hướng dẫn build một image 
 + Tạo một thư mục "mydockerbuild"
