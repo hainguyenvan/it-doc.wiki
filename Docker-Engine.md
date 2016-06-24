@@ -72,7 +72,27 @@ $ docker version
 ```
 $ docker run hello-world
 ```
-#### Hướng dẫn build một image 
+#### Một số lệnh với docker
++ Hiển thị toàn bộ các container đang chạy 
+```
+$ docker ps -a
+or
+$ docker ps 
+```
++ Xóa một container đang chạy 
+```
+$ docker rm -f CONTAINER_ID 
+```
++ Hiển thị các images  
+```
+docker images 
+```
++ Push một images từ trên docker hub về máy 
+```
+$ docker push NAME_IMAGE:TAG
+```
+
+### 3.Hướng dẫn build một image 
 + Tạo một thư mục "mydockerbuild"
 ```
 $ mkdir mydockerbuild
@@ -101,27 +121,6 @@ CMD /usr/games/fortune -a | cowsay
 docker build -t docker-whale .
 ```
 
-
-
-#### Một số lệnh với docker
-+ Hiển thị toàn bộ các container đang chạy 
-```
-$ docker ps -a
-or
-$ docker ps 
-```
-+ Xóa một container đang chạy 
-```
-$ docker rm -f CONTAINER_ID 
-```
-+ Hiển thị các images  
-```
-docker images 
-```
-+ Push một images từ trên docker hub về máy 
-```
-$ docker push NAME_IMAGE:TAG
-```
 
 
 
