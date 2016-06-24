@@ -100,6 +100,10 @@ $ docker run -t -i ubuntu /bin/bash
    + **-i** image 
    + **ubuntu** chạy image ubuntu
    + **/bin/bash** truy cập vào teminal của máy ảo
++ Kiểm tra IP của một container 
+```
+$ docker inspect IMAGE_ID | grep IPA
+```
 
 ### 3.Hướng dẫn build một image 
 + Tạo một thư mục "mydockerbuild"
