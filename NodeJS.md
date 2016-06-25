@@ -114,9 +114,34 @@ sudo npm install npm -g
 ```
 npm -v
 ```
+### 7.NodeJS
+#### Assert 
++ assert(TRUE):Kiểm tra xem giá trị có bằng True hay không nếu là True thì khồng có lỗi còn không sẽ báo lỗi khi thực thi 
+```
+assert(True)
+```
++ assert.deepEqual(value_1,value_2):Kiểm tra xem 2 giá trị có bằng nhau hay không,có thể kiểm tra 2 object
+```
+assert.deepEqual(value_1,value_2)
+```
++ assert.equal(vaule_1,vaule_2):Kiểm tra xem 2 giá trị có bằng nhau hay không 
+```
+const assert = require('assert');
+assert.equal(1, 1);
+  // OK, 1 == 1
+assert.equal(1, '1');
+  // OK, 1 == '1'
+assert.equal(1, 2);
+  // AssertionError: 1 == 2
+assert.equal({a: {b: 1}}, {a: {b: 1}});
+  //AssertionError: { a: { b: 1 } } == { a: { b: 1 } }
+```
++ https://nodejs.org/dist/latest-v4.x/docs/api/assert.html
 
-
-
+#### Buffer
++ https://nodejs.org/dist/latest-v4.x/docs/api/buffer.html
+#### Addon C/C++
++ https://nodejs.org/dist/latest-v4.x/docs/api/addons.html
 
 
 
@@ -128,4 +153,3 @@ npm -v
 
 ### Tham khảo
 + http://www.tutorialspoint.com/nodejs
-
