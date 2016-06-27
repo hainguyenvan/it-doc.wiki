@@ -1,0 +1,12 @@
+### Hướng dẫn cài đặt elastichsearch
++ Yêu cầu máy cần cài đặt Java 7
+  + https://github.com/RomBK/IT/wiki/Java
++ Downloads elastich và giải nén 
+```
+https://www.elastic.co/products/elasticsearch
+```
++ Chạy elastichsearch
+```
+cd ELASRICHSEARCH_ROOT/bin
+$ ./elasticsearch
+```
