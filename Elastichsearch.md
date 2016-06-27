@@ -10,3 +10,25 @@ https://www.elastic.co/products/elasticsearch
 cd ELASRICHSEARCH_ROOT/bin
 $ ./elasticsearch
 ```
+### Limit trong elastich
++ Chạy câu lênh sau 
+```
+{
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "match_all": {
+          }
+        }
+      ],
+      "must_not": [
+      ],
+      "should": [
+      ]
+    }
+  },
+  "from": 0,
+  "size": 30
+}
+```
