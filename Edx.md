@@ -23,6 +23,8 @@ sudo apt-get remove virtualbox virtualbox-4.* virtualbox-5.0
 sudo apt-get remove --purge virtualbox
 sudo rm ~/"VirtualBox VMs" -Rf
 sudo rm ~/.config/VirtualBox/ -Rf
+sudo apt-get remove virtualbox-4*
+sudo apt-get remove virtualbox-5*
 ```
 + Hoặc có thể cài đặt 
 ```
