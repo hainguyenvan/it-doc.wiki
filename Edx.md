@@ -41,4 +41,9 @@ curl -L https://raw.githubusercontent.com/edx/configuration/named-release/dogwoo
 vagrant plugin install vagrant-hostsupdater
 vagrant up
 ```
-
+### Một số lỗi gặp phải khi cài đặt Edx 
++ Lỗi 
+``` 
+Error A box must be specified
+```
+==> Kiểm tra file **Vagrantfile**
