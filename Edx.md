@@ -47,3 +47,5 @@ vagrant up
 Error A box must be specified
 ```
 ==> Kiểm tra file **Vagrantfile**
++ https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/fullstack/Vagrantfile
+
