@@ -31,3 +31,14 @@ sudo apt-get install vagrant
 vagrant -h
 vagrant --version
 ```
+
+#### Cài đặt Edx 
++ Thực thi câu lệnh sau 
+```
+mkdir fullstack
+cd fullstack
+curl -L https://raw.githubusercontent.com/edx/configuration/named-release/dogwood/vagrant/release/fullstack/Vagrantfile > Vagrantfile
+vagrant plugin install vagrant-hostsupdater
+vagrant up
+```
+
