@@ -24,6 +24,10 @@ sudo apt-get remove --purge virtualbox
 sudo rm ~/"VirtualBox VMs" -Rf
 sudo rm ~/.config/VirtualBox/ -Rf
 ```
++ Hoặc có thể cài đặt 
+```
+sudo apt-get -y install virtualbox
+```
 
 #### Cài đặt vagrant
 + Tham khảo  
