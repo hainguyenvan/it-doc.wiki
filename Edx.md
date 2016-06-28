@@ -18,6 +18,6 @@ sudo apt-get install virtualbox-5.0
 vboxmanage --version
 ```
 
-#### Cài đặt vagarnt
+#### Cài đặt vagrant
 + Tham khảo  
   + https://www.howtoinstall.co/en/ubuntu/xenial/vagrant
