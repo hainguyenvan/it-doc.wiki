@@ -49,6 +49,12 @@ vagrant --version
 sudo rm -rf /opt/vagrant
 sudo rm -f /usr/bin/vagrant
 ```
++ Hoặc cũng có thể cài đặt 
+```
+wget https://releases.hashicorp.com/vagrant/1.8.0/vagrant_1.8.0_x86_64.deb
+sudo dpkg -i vagrant_1.8.0_x86_64.deb
+vagrant plugin install vagrant-vbguest
+```
 
 
 
