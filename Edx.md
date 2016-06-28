@@ -21,3 +21,13 @@ vboxmanage --version
 #### Cài đặt vagrant
 + Tham khảo  
   + https://www.howtoinstall.co/en/ubuntu/xenial/vagrant
++ Cài đặt Vagrant
+```
+sudo apt-get update
+sudo apt-get install vagrant
+```
++ Kiểm tra version Vagrant
+```
+vagrant -h
+vagrant --version
+```
