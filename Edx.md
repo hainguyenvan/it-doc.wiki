@@ -38,6 +38,13 @@ sudo apt-get install vagrant
 vagrant -h
 vagrant --version
 ```
++ Gỡ bỏ vagrant
+```
+sudo rm -rf /opt/vagrant
+sudo rm -f /usr/bin/vagrant
+```
+
+
 
 #### Cài đặt Edx 
 + Thực thi câu lệnh sau 
