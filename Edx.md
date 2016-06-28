@@ -1,6 +1,7 @@
 ### Hướng dẫn cài đặt Edx(FullStack)
 + Tham khảo
   + https://openedx.atlassian.net/wiki/display/OpenOPS/Running+Fullstack
+
 #### Cài đặt Virtualbox
 + Tham khảo
   + http://tecadmin.net/install-oracle-virtualbox-on-ubuntu/#
@@ -12,6 +13,11 @@ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | s
 sudo apt-get update
 sudo apt-get install virtualbox-5.0
 ```
++ Kiểm tra Virtualbox
+```
+vboxmanage --version
+```
 
-+ Cài đặt vagarnt 
-+ https://www.howtoinstall.co/en/ubuntu/xenial/vagrant
+#### Cài đặt vagarnt
++ Tham khảo  
+  + https://www.howtoinstall.co/en/ubuntu/xenial/vagrant
