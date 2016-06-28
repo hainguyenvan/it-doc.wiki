@@ -17,6 +17,13 @@ sudo apt-get install virtualbox-5.0
 ```
 vboxmanage --version
 ```
++ Gỡ bỏ Virtualbox 
+```
+sudo apt-get remove virtualbox virtualbox-4.* virtualbox-5.0
+sudo apt-get remove --purge virtualbox
+sudo rm ~/"VirtualBox VMs" -Rf
+sudo rm ~/.config/VirtualBox/ -Rf
+```
 
 #### Cài đặt vagrant
 + Tham khảo  
