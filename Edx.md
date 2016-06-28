@@ -1,4 +1,4 @@
-### Hướng dẫnc cài đặt Edx(FullStack)
+### Hướng dẫn cài đặt Edx(FullStack)
 #### Cài đặt Virtualbox
 + Tham khảo
   + http://tecadmin.net/install-oracle-virtualbox-on-ubuntu/#
