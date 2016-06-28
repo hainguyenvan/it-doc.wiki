@@ -1,4 +1,6 @@
 ### Hướng dẫn cài đặt Edx(FullStack)
++ Tham khảo
+  + https://openedx.atlassian.net/wiki/display/OpenOPS/Running+Fullstack
 #### Cài đặt Virtualbox
 + Tham khảo
   + http://tecadmin.net/install-oracle-virtualbox-on-ubuntu/#
