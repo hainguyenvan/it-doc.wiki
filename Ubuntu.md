@@ -36,6 +36,10 @@ sudo ufw disable
 ```
 netstat -tulnp | grep PORT
 ```
++ Lệnh xem dữ liệu trên ổ cứng có đinh dạng NTFS
+```
+sudo ntfsfix /dev/sda2
+```
 
 ### 2.Cài đặt subline text trên ubuntu
 + Cài đặt Sublime-Text-2
