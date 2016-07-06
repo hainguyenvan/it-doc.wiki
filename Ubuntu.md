@@ -40,6 +40,10 @@ netstat -tulnp | grep PORT
 ```
 sudo ntfsfix /dev/sda2
 ```
++ Lệnh find trên Ubuntu
+```
+find / -type f -name "FILE_NAME"
+```
 
 ### 2.Cài đặt subline text trên ubuntu
 + Cài đặt Sublime-Text-2
