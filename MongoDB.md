@@ -1,4 +1,6 @@
 ## 1.Hướng dẫn cài đặt mongo(Ubuntu 15.04) 
++ Tham khảo
+  + https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 + Cài đặt mongoDB
 ```
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
