@@ -6,6 +6,7 @@
 + Tham khảo
   + http://tecadmin.net/install-oracle-virtualbox-on-ubuntu/#
   + http://www.ubuntumaniac.com/2016/05/install-oracle-vm-virtualbox-5020-on.html
+  + http://askubuntu.com/questions/693460/upgrading-virtualbox-from-4-3-to-5
 + Thực thi câu lệnh
 ```
 sudo sh -c "echo 'deb http://download.virtualbox.org/virtualbox/debian xenial contrib non-free' >> /etc/apt/sources.list.d/virtualbox.list"
