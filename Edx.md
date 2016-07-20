@@ -77,4 +77,8 @@ Error A box must be specified
 + https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/fullstack/Vagrantfile
 
 + Lỗi khi cài đặt Vitualbox 
+```
+VBox on 14.04: Kernel driver not installed (rc=-1908) [duplicate]
+```
+==> Sửa
   + http://askubuntu.com/questions/498900/vbox-on-14-04-kernel-driver-not-installed-rc-1908
