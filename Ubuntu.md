@@ -59,4 +59,25 @@ sudo apt-get update
 sudo apt-get install sublime-text-installer
 ```
 
+### 3.Hướng dẫn cập nhật phiên bản Ubuntu 
++ Upgrade Ubuntu 14.04 to Ubuntu 16.04 – Server Upgrade
++ Tham khảo 
+  + http://www.tecmint.com/upgrade-ubuntu-14-04-to-16-04/
++ Thực thi câu lệnh sau 
+```
+$ sudo apt-get update && sudo apt-get dist-upgrade
+$ sudo init 6
+$ sudo apt-get install update-manager-core
+```
++ Sửa cấu hình file /etc/update-manager/release-upgrades
+```
+$ sudo vi /etc/update-manager/release-upgrades
+thêm vào Prompt=lts
+```
++ Thực thi câu lệnh sau 
+```
+$ sudo do-release-upgrade -d
+$ sudo init 6
+```
+
 
