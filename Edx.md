@@ -76,6 +76,5 @@ Error A box must be specified
 ==> Kiểm tra file **Vagrantfile**
 + https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/fullstack/Vagrantfile
 
-
-### Hướng dẫn cài đặt Edx(Devstack)
-
++ Lỗi khi cài đặt Vitualbox 
+  + http://askubuntu.com/questions/498900/vbox-on-14-04-kernel-driver-not-installed-rc-1908
