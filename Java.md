@@ -18,8 +18,8 @@ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_x/jr
 ```
 + Xét đường dẫn java 
 ```
-su -
-nano /etc/environment
+sudo nano /etc/environment
+JAVA_HOME="/usr/lib/jvm/jdk1.7.0_79"
 ```
 + Kiểm tra version java 
 ```
