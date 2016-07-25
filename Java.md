@@ -9,6 +9,7 @@ sudo mkdir /usr/lib/jvm/
 ```
 + Di chuyển vào thư mục vừa downloads và chạy câu lệnh sau:
 ```
+tar -zxvf FILE_NAME
 sudo mv jdk1.7.0_x/ /usr/lib/jvm/jdk1.7.0_x
 ```
 + Cài đặt java
