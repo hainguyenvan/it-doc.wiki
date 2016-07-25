@@ -30,5 +30,12 @@ echo $JAVA_HOME
 ```
 ### 2.Gradle trong Java
 
+### 3. Huong dan go bo java tren may 
++ Tham khao :https://ubuntuforums.org/showthread.php?t=2218888
++ Thuc thi cau lenh sau 
+```
+sudo apt-get purge openjdk*
+sudo apt-get purge icedtea-* openjdk-*
+```
 
 
