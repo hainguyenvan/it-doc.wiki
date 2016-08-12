@@ -14,5 +14,9 @@ https://git-scm.com/
 $ git config --global user.name "hainv"
 $ git config --global user.email hainv@example.com
 ```
+#### Git clone
+```
+GIT_SSL_NO_VERIFY=true git clone https://github.com/p/repo.git
+```
 
 
