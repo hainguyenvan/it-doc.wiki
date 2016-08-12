@@ -20,7 +20,7 @@ git clone https://github.com/p/repo.git
 ```
 #### Bo xac thuc sslVerify
 ```
-git config http.sslVerify "false"
+git config --global http.sslVerify "false"
 ```
 
 
