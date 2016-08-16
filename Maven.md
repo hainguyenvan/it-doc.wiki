@@ -1,24 +1,15 @@
 #### 1. Tham khao 
 + https://maven.apache.org/install.html
++ http://www.mkyong.com/maven/how-to-install-maven-in-ubuntu/
 
 #### 2. Huong dan cai dat maven 
-+ Downloads maven (Binary tar.gz archive)
-  + https://maven.apache.org/download.cgi
-+ Thuc thi cau lenh sau 
++ Thực thi câu lệnh sau 
 ```
-$ cd ROOT_MAVEN
-$ tar xzvf apache-maven-3.3.9-bin.tar.gz
-$ cd bin
+# sudo apt-get install maven
 ```
-+ Cau hinh bien moi truong cho maven
++ Kiểm tra version maven
 ```
-# nano /etc/environment
+$ mvn -version
 ```
-+ Them noi dung sau 
-```
-ROOT_MAVEN/bin 
-```
-+ Kiem tra version maven
-```
-mvn -v
-```
+
+
