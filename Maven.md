@@ -22,5 +22,32 @@ $ source /etc/environment
 mvn -v
 ```
 
+#### 3. Hướng dẫn tạo một project bằng maven 
++ Tạo một project với maven
++ Tạo một file App.java có nội dung sau 
+```
+package app;
+
+/**
+ * Created by rombk on 23/08/2016.
+ */
+public class App {
+
+  public static void main(String[] args) {
+    System.out.println("Maven demo");
+  }
+}
+```
++ Biuld project
+```
+mvn package
+```
++ Chạy file java 
+```
+$ cd ../target
+$ java -cp maventest-1.0-SNAPSHOT.jar app.App
+```
+
+
 
 
