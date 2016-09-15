@@ -2,8 +2,8 @@
 + Tham khảo
 https://git-scm.com/
 
-#### Huong dan cai dat git
-+ Chay cau lenh sau 
+#### Hướng dẫn cài đặt git
++ Chạy câu lệnh sau
 ```
 # sudo apt-get update
 # sudo apt-get install -y git
@@ -18,7 +18,7 @@ $ git config --global user.email hainv@example.com
 ```
 git clone https://github.com/p/repo.git
 ```
-#### Bo xac thuc sslVerify
+#### Bỏ xác thực sslVerify
 ```
 git config --global http.sslVerify "false"
 ```
