@@ -44,6 +44,15 @@ sudo ntfsfix /dev/sda2
 ```
 find / -type f -name "FILE_NAME"
 ```
++ Lênh kiểm tra mở port trên ubuntu 
+```
+# netstat -tlnp | grep 80
+# kill ID
+```
++ Lệnh tìm kiếm theo tên 
+```
+$ whereis NAME
+```
 
 ### 2.Cài đặt subline text trên ubuntu
 + Cài đặt Sublime-Text-2
