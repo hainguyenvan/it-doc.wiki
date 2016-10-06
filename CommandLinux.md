@@ -1,4 +1,3 @@
-### Command linux 
 + The command less writes the contents of a file onto the screen a page at a time.
 ```
 less FILE_NAME
