@@ -17,6 +17,5 @@ $ scp <localfile>username@tohostname:<remotefile>
 + Tham khao
   + http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/
 + Install Java 1.7
-```
 
 
