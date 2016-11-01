@@ -38,5 +38,7 @@ pick -> reword
 $ git push -f origin BRANCH_NAME
 ```
 
+#### Xoa commit tren git 
++ http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git
 
 
