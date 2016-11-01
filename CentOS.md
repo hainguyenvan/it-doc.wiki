@@ -13,3 +13,10 @@ cat /etc/redhat-release | grep -oE '[0-9]+\.[0-9]+'
 $ scp <localfile>username@tohostname:<remotefile>
 ```
 
+#### Install Java 1.7
++ Tham khao
+  + http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/
++ Install Java 1.7
+```
+
+
