@@ -36,3 +36,6 @@ $ react-native init AwesomeProject
 $ cd AwesomeProject
 $ react-native run-android
 ```
+
+http://stackoverflow.com/questions/41181412/unable-to-build-react-native-2-project-to-phone
+http://stackoverflow.com/questions/9350666/how-to-usb-connect-android-devices-with-adb-under-ubuntu
