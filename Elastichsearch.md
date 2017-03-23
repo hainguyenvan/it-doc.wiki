@@ -32,3 +32,7 @@ $ ./elasticsearch
   "size": 30
 }
 ```
+### Xóa dữ liệu trong **Elastichsearch**
+```
+curl -XDELETE 'http://localhost:9200/webpage/_query' -d '{"query" : {"match_all" : {} }}'
+```
