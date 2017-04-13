@@ -24,5 +24,7 @@ $ scp <localfile>username@tohostname:<remotefile>
 # ln -sf /lib/systemd/system/runlevel5.target /etc/systemd/system/default.target
 ```
 
+#### Cấu hình mạng với CentOS 7
++ http://www.krizna.com/centos/setup-network-centos-7/
 
 
