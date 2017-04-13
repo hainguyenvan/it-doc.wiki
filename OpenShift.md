@@ -1,45 +1,85 @@
 ## Cài đặt OpenShift(CentOS 7)
-#### 1. Yêu cầu cần có **docker** 
-+ Kiểm tra **docker**
+#### 1. Caì đặt **docker**
++ Cài đặt docker
 ```
-$ docker info
+yum install docker wget vim
 ```
-+ [Cài đặt](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-centos-7) **docker**
++ Thêm cấu hình vào **/etc/sysconfig/docker**
 ```
-# yum check-update
-$ curl -fsSL https://get.docker.com/ | sh
-# systemctl start docker
+# INSECURE_REGISTRY='--insecure-registry'
+to
+INSECURE_REGISTRY='--insecure-registry 172.30.0.0/16'
 ```
-+ Kiểm tra **docker** đã chạy
++ Restart docker
+```
+# systemctl restart docker
+```
++ Kiểm tra status docker
 ```
 # systemctl status docker
-
-Output
-● docker.service - Docker Application Container Engine
-   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
-   Active: active (running) since Sun 2016-05-01 06:53:52 CDT; 1 weeks 3 days ago
-     Docs: https://docs.docker.com
- Main PID: 749 (docker)
-```
-+ Cấu hình để **docker** được chạy mỗi khi server được khởi động
-```
-# systemctl enable docker
-```
-+ Chạy thử  **hello-world** với **docker**
-```
-# docker run hello-world
-
-Output
-Hello from Docker.
-This message shows that your installation appears to be working correctly.
-...
-```
-+ Tìm kiếm một **images** trên Docker Hub
-```
-# docker search centos
 ```
 
-#### 2. 
+#### 2. Cài đặt **OpenShift**
++ Cấu hình **/etc/hosts**
+```
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+to
+127.0.0.1   <HOSTNAME> localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
++ Cài đặt openshift
+```
+$ cd /tmp
+$ wget https://github.com/openshift/origin/releases/download/v1.3.0/openshift-origin-server-v1.3.0-3ab7af3d097b57f933eccef684a714f2368804e7-linux-64bit.tar.gz 
+$ tar xf openshift-origin-server-*.tar.gz
+$ cd openshift-origin-server-*
+# mv k* o* /usr/local/sbin/
+```
++ Tạo một file **/usr/local/bin/start_openshift.sh**
+```
+#!/bin/bash
+cd /opt/openshift/
+openshift start --public-master='https://<PUBLIC_IP>:8443' --master='https://<PRIVATE_IP>:8443'
+```
++ Tạo một file **/etc/systemd/system/openshift.service**
+```
+[Unit]
+Description=OpenShift Origin Server
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/start_openshift.sh
+```
++ Chạy **OpenShift**
+```
+# chmod u+x /usr/local/bin/start_openshift.sh
+# mkdir /opt/openshift/
+# systemctl daemon-reload
+# systemctl start openshift
+```
++ Kiểm tra status openshift
+```
+# systemctl status openshift
+```
++ Đăng ký một tài khoản openshift
+```
+$ export KUBECONFIG=/opt/openshift/openshift.local.config/master/admin.kubeconfig
+$ export CURL_CA_BUNDLE=/opt/openshift/openshift.local.config/master/ca.crt
+$ source /root/.bashrc
+$ oc login -u system:admin
+$ oadm policy add-scc-to-user hostnetwork -z router
+$ oadm router
+$ oadm registry
+```
++ Thực thi câu lênh để thêm cấu hình vào firewal
+```
+# firewall-cmd --permanent --zone=public --add-port=80/tcp
+# firewall-cmd --permanent --zone=public --add-port=443/tcp
+# firewall-cmd --permanent --zone=public --add-port=8443/tcp
+# firewall-cmd --reload
+```
++ Truy cập vào địa chỉ :https://<IP>:8443
 
 ## Tham khảo
 + https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
