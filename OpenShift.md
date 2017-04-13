@@ -1,5 +1,5 @@
 ## Cài đặt OpenShift(CentOS 7)
-1. Yêu cầu cần có **docker** 
+#### 1. Yêu cầu cần có **docker** 
 + Kiểm tra **docker**
 ```
 $ docker info
