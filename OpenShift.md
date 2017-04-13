@@ -42,6 +42,7 @@ This message shows that your installation appears to be working correctly.
 #### 2. 
 
 ## Tham khảo
++ https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
 + https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-openshift-origin-on-centos-6-5
 
