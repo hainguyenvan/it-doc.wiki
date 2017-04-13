@@ -25,6 +25,10 @@ Output
 ```
 # systemctl enable docker
 ```
++ Chạy thử  **hello-world** với **docker**
+```
+# docker run hello-world
+```
 
 ## Tham khảo
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
