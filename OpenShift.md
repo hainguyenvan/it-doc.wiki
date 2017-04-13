@@ -21,6 +21,10 @@ Output
      Docs: https://docs.docker.com
  Main PID: 749 (docker)
 ```
++ Cấu hình để **docker** được chạy mỗi khi server được khởi động
+```
+# systemctl enable docker
+```
 
 ## Tham khảo
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
