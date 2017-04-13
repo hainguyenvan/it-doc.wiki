@@ -84,6 +84,7 @@ $ oadm registry
 
 ## Tạo một ví dụ với openshift
 + https://blog.openshift.com/create-build-pipelines-openshift-3-3/
++ https://www.youtube.com/watch?v=aQ3Nta2WR94
 
 ## Tham khảo
 + https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
