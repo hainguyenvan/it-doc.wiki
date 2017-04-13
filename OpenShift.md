@@ -79,7 +79,7 @@ $ oadm registry
 # firewall-cmd --permanent --zone=public --add-port=8443/tcp
 # firewall-cmd --reload
 ```
-+ Truy cập vào địa chỉ :https://<IP>:8443
++ Truy cập vào địa chỉ :https://IP_SERVER:8443
 
 ## Tham khảo
 + https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
