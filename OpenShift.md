@@ -81,6 +81,10 @@ $ oadm registry
 ```
 + Truy cập vào địa chỉ :https://IP_SERVER:8443
 
+
+## Tạo một ví dụ với openshift
++ https://blog.openshift.com/create-build-pipelines-openshift-3-3/
+
 ## Tham khảo
 + https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
