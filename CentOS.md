@@ -14,8 +14,15 @@ $ scp <localfile>username@tohostname:<remotefile>
 ```
 
 #### Install Java 1.7
-+ Tham khao
++ Tham khaỏ
   + http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/
 + Install Java 1.7
+
+#### Cài giao diện trên ContOS 7
+```
+# yum groupinstall "GNOME Desktop" "Graphical Administration Tools"
+# ln -sf /lib/systemd/system/runlevel5.target /etc/systemd/system/default.target
+```
+
 
 
