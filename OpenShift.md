@@ -5,6 +5,22 @@
 $ docker info
 ```
 + [Cài đặt](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-centos-7) **docker**
+```
+# yum check-update
+$ curl -fsSL https://get.docker.com/ | sh
+# systemctl start docker
+```
++ Kiểm tra **docker** đã chạy
+```
+# systemctl status docker
+
+Output
+● docker.service - Docker Application Container Engine
+   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2016-05-01 06:53:52 CDT; 1 weeks 3 days ago
+     Docs: https://docs.docker.com
+ Main PID: 749 (docker)
+```
 
 ## Tham khảo
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
