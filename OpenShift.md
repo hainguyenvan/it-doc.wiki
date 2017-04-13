@@ -28,6 +28,15 @@ Output
 + Chạy thử  **hello-world** với **docker**
 ```
 # docker run hello-world
+
+Output
+Hello from Docker.
+This message shows that your installation appears to be working correctly.
+...
+```
++ Tìm kiếm một **images** trên Docker Hub
+```
+# docker search centos
 ```
 
 ## Tham khảo
