@@ -47,3 +47,4 @@ This message shows that your installation appears to be working correctly.
 
 ## Note :
 + Thử nghiệm trên **CentOS** hoặc **RHEL**
++ [Cấu hình mạng CentOS 7](http://www.krizna.com/centos/setup-network-centos-7/)
