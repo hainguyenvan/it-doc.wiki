@@ -81,6 +81,28 @@ $ oadm registry
 ```
 + Truy cập vào địa chỉ :https://IP_SERVER:8443
 
+## Tải images mặc định của **OpenShift**
++ Login vào **openshift**
+```
+# oc loging
+```
++ Tải images mặc
+```
+$ git clone https://github.com/openshift/openshift-ansible
+# oc create -f \
+    openshift-ansible/roles/openshift_examples/files/examples/v1.3/image-streams/image-streams-centos7.json \
+    -n test
+
+# oc create -f \
+    openshift-ansible/roles/openshift_examples/files/examples/v1.3/xpaas-streams/jboss-image-streams.json \
+    -n test
+
+# oc create -f \
+    openshift-ansible/roles/openshift_examples/files/examples/v1.3/db-templates -n test
+
+# oc create -f \
+    openshift-ansible/roles/openshift_examples/files/examples/v1.3/quickstart-templates -n test
+```
 
 ## Tạo một ví dụ với openshift
 + https://blog.openshift.com/create-build-pipelines-openshift-3-3/
