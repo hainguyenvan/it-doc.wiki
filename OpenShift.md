@@ -108,6 +108,11 @@ $ git clone https://github.com/openshift/openshift-ansible
 + https://blog.openshift.com/create-build-pipelines-openshift-3-3/
 + https://www.youtube.com/watch?v=aQ3Nta2WR94
 
+## Xóa file cấu hình **oc**
+```
+# rm -r~/.kube/config
+```
+
 ## Tham khảo
 + https://www.clouda.ca/blog/general/openshift-on-centos-7-quick-installation/
 + http://sudhaker.com/10/install-the-latest-openshift-v3-on-centos-7-1
