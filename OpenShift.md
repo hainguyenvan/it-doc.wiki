@@ -84,7 +84,7 @@ $ oadm registry
 ## Tải images mặc định của **OpenShift**
 + Login vào **openshift**
 ```
-# oc loging
+# oc login
 ```
 + Tải images mặc
 ```
@@ -102,6 +102,8 @@ $ git clone https://github.com/openshift/openshift-ansible
 
 # oc create -f \
     openshift-ansible/roles/openshift_examples/files/examples/v1.3/quickstart-templates -n test
+
+# oc cluster up
 ```
 
 ## Tạo một ví dụ với openshift
