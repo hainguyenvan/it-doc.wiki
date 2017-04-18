@@ -106,6 +106,16 @@ $ git clone https://github.com/openshift/openshift-ansible
 # oc cluster up
 ```
 
+## Một số lệnh cơ bản trong **OpenShift**
++ Liệt kê các images
+```
+# oc get all
+```
++ Liệt kê các images đang chạy
+```
+# oc get -w
+```
+
 ## Tạo một ví dụ với openshift
 + https://blog.openshift.com/create-build-pipelines-openshift-3-3/
 + https://www.youtube.com/watch?v=aQ3Nta2WR94
