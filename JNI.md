@@ -28,7 +28,7 @@ $ javac HelloWorld.java
 ```
 $ javah HelloWorld
 or
-$ javah -d "FOLDER" PACKET_NAME.CLASS_NAME
+$ javah -o FOLDER/FILE_NAME.h PACKET_NAME.CLASS_NAME
 ```
 + Tạo một file **ctest.c**
 ```
