@@ -10,7 +10,7 @@ public class HelloWorld {
   native void helloFromC();
 
   static {
-    System.loadLibrary("ctest");
+    System.load("LIB_PATH");
   }
 
   static public void main(String argv[]) {
