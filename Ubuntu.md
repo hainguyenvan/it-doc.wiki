@@ -67,7 +67,10 @@ sudo add-apt-repository ppa:webupd8team/sublime-text-3
 sudo apt-get update
 sudo apt-get install sublime-text-installer
 ```
-
++ Câu lệnh tìm file
+```
+$ find / -name jni_md.h 2> /dev/null
+```
 ### 3.Hướng dẫn cập nhật phiên bản Ubuntu 
 + Upgrade Ubuntu 14.04 to Ubuntu 16.04 – Server Upgrade
 + Tham khảo 
