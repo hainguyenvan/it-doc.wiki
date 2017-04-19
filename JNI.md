@@ -44,3 +44,6 @@ JNIEXPORT void JNICALL Java_HelloWorld_helloFromC
 $ gcc -fPIC -o LIB_NAME.so -shared -I/usr/lib/jvm/jdk1.7.0_79/include -I/usr/lib/jvm/jdk1.7.0_79/include/linux C_FILE.c -lc
 ```
 
+## Tham khảo
++ http://stuf.ro/calling-c-code-from-java-using-jni
++ https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html
