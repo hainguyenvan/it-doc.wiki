@@ -1,5 +1,5 @@
 ## Java Native Interface (JNI)
-+ Java hỗ trợ tạo ra một tập các function "interface" sau đó các ngôn ngữ như C/C++ có thể implement các function đó và java chỉ việc gọi các hàm đã được implement
++ Java hỗ trợ tạo ra một tập các function **"interface"** sau đó các ngôn ngữ như C/C++ có thể implement các function đó và java chỉ việc gọi các hàm đã được implement
 + Java cũng cấp **Interface**,còn việc implement nội dung function có thể dùng ngôn ngữ C/C++ 
 
 ## Example JNI
