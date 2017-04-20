@@ -22,13 +22,17 @@ public class HelloWorld {
 + Compile file java
 ```
 $ javac HelloWorld.java
+or JNI in packet
+$ javac example/HelloJNI.java
 ```
 + Tạo một file header
   + Có một số options http://docs.oracle.com/javase/7/docs/technotes/tools/windows/javah.html
 ```
 $ javah HelloWorld
-or
-$ javah -o FOLDER/FILE_NAME.h PACKET_NAME.CLASS_NAME
+or JNI in packet
+$ javah -o FOLDER/FILE_NAME.h PACKET_NAME.CLASS_NAME 
+or 
+$ javah -d include example.HelloJNI
 ```
 + Tạo một file **ctest.c**
 ```
