@@ -1,6 +1,6 @@
 ## Java Native Interface (JNI)
 + Java hỗ trợ tạo ra một tập các function **"interface"** sau đó các ngôn ngữ như C/C++ có thể implement các function đó và java chỉ việc gọi các function **"interface"**
-+ Java generator**interface**,C/C++ overite function
++ Java generator **interface**,C/C++ overite function
 
 ## Example JNI
 + Create file **HelloWorld**
