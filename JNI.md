@@ -165,7 +165,7 @@ JNIEXPORT void JNICALL Java_TestJNICallBackMethod_nativeMethod
 ```
 jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"FUNCTION_NAME", "SIGNATURE");
 ```
-+ get signature **function**
++ Get signature **function**
 ```
 $ javap -s -p TestJNICallBackMethod
 ```
