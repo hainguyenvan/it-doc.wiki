@@ -3,7 +3,7 @@
 + Java cũng cấp **interface**,còn việc implement nội dung function có thể dùng ngôn ngữ C/C++ 
 
 ## Example JNI
-+ Tạo một file **HelloWorld**
++ Create file **HelloWorld**
 ```
 public class HelloWorld {
 
@@ -25,8 +25,8 @@ $ javac HelloWorld.java
 or JNI in packet
 $ javac example/HelloJNI.java
 ```
-+ Tạo một file header
-  + Có một số options http://docs.oracle.com/javase/7/docs/technotes/tools/windows/javah.html
++ Create file header
+  + Selector options http://docs.oracle.com/javase/7/docs/technotes/tools/windows/javah.html
 ```
 $ javah HelloWorld
 or JNI in packet
@@ -34,7 +34,7 @@ $ javah -o FOLDER/FILE_NAME.h PACKET_NAME.CLASS_NAME
 or 
 $ javah -d include example.HelloJNI
 ```
-+ Tạo một file **ctest.c**
++ Create file **ctest.c**
 ```
 #include <jni.h>
 #include <stdio.h>
@@ -46,13 +46,13 @@ JNIEXPORT void JNICALL Java_HelloWorld_helloFromC
     printf("Hello from C!\n");
 }
 ```
-+ Build lib
++ Build lib **so**
 ```
 $ gcc -fPIC -o LIB_NAME.so -shared -I/usr/lib/jvm/jdk1.7.0_79/include -I/usr/lib/jvm/jdk1.7.0_79/include/linux C_FILE.c -lc
 ```
 
 ## Example JNI Passing Primitives
-+ Tạo một file **TestJNIPrimitive.java**
++ Create file **TestJNIPrimitive.java**
 ```
 public class TestJNIPrimitive {
 
@@ -67,8 +67,8 @@ public class TestJNIPrimitive {
   }
 }
 ```
-+ Thực hiện các lệnh **compile**
-+ Tạo một file **testjniprimitive.c**
++ Run command **compile**
++ Create file **testjniprimitive.c**
 ```
 #include <jni.h>
 #include <stdio.h>
@@ -84,7 +84,7 @@ JNIEXPORT jdouble JNICALL Java_example_TestJNIPrimitive_average
 ```
 
 ## Example JNI Callback Instance Methods and Static Methods
-+ Từ một hàm trong C/C++ chúng ta có thể gọi đến một hàm trong java
++ C/C++ call function Java
 + **JNI Program - TestJNICallBackMethod.java**
 ```
 public class TestJNICallBackMethod {
@@ -161,11 +161,11 @@ JNIEXPORT void JNICALL Java_TestJNICallBackMethod_nativeMethod
    (*env)->ReleaseStringUTFChars(env, resultJNIStr, resultCStr);
 }
 ```
-+ Lấy ra một **methodID**
++ Get **methodID**
 ```
 jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"FUNCTION_NAME", "SIGNATURE");
 ```
-+ Lấy chữ ký của một **function**
++ get signature **function**
 ```
 $ javap -s -p TestJNICallBackMethod
 ```
@@ -181,7 +181,7 @@ J|long
 F|float
 D|double
 
-## Tham khảo
+## References
 + http://docs.oracle.com/javase/1.5.0/docs/guide/jni/spec/types.html#wp276
 + http://stuf.ro/calling-c-code-from-java-using-jni
 + https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html
