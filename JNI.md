@@ -168,8 +168,34 @@ jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"FUNCTION_NAME", "
 + Get signature **function**
 ```
 $ javap -s -p TestJNICallBackMethod
-```
 
+public class example.TestJNICallBackMethod {
+  public example.TestJNICallBackMethod();
+    Signature: ()V
+
+  private native void nativeMethod();
+    Signature: ()V
+
+  private void callback();
+    Signature: ()V
+
+  private void callback(java.lang.String);
+    Signature: (Ljava/lang/String;)V
+
+  private double callbackAverage(int, int);
+    Signature: (II)D
+
+  private static java.lang.String callbackStatic();
+    Signature: ()Ljava/lang/String;
+
+  public static void main(java.lang.String[]);
+    Signature: ([Ljava/lang/String;)V
+
+  static {};
+    Signature: ()V
+}
+```
++ Type Signature
 Type Signature | Java Type
 ---------------|------------
 Z|boolean
