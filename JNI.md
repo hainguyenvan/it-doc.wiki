@@ -83,9 +83,102 @@ JNIEXPORT jdouble JNICALL Java_example_TestJNIPrimitive_average
 }
 ```
 
-## Example JNI Passing Strings
-+ 
+## Example JNI Callback Instance Methods and Static Methods
++ Từ một hàm trong C/C++ chúng ta có thể gọi đến một hàm trong java
++ **JNI Program - TestJNICallBackMethod.java**
+```
+public class TestJNICallBackMethod {
+  static {
+    System.load("/home/user1/Project/tmp/jni-example/src/include/libtestjnicallbackmethod.so"); // myjni.dll (Windows) or libmyjni.so (Unixes)
+  }
+
+  // Declare a native method that calls back the Java methods below
+  private native void nativeMethod();
+
+  // To be called back by the native code
+  private void callback() {
+    System.out.println("In Java");
+  }
+
+  private void callback(String message) {
+    System.out.println("In Java with " + message);
+  }
+
+  private double callbackAverage(int n1, int n2) {
+    return ((double)n1 + n2) / 2.0;
+  }
+
+  // Static method to be called back
+  private static String callbackStatic() {
+    return "From static Java method";
+  }
+
+  // Test Driver
+  public static void main(String args[]) {
+    new TestJNICallBackMethod().nativeMethod();
+  }
+}
+```
++ **C Implementation - TestJNICallBackMethod.c**
+```
+#include <jni.h>
+#include <stdio.h>
+#include "TestJNICallBackMethod.h"
+ 
+JNIEXPORT void JNICALL Java_TestJNICallBackMethod_nativeMethod
+          (JNIEnv *env, jobject thisObj) {
+ 
+   // Get a class reference for this object
+   jclass thisClass = (*env)->GetObjectClass(env, thisObj);
+ 
+   // Get the Method ID for method "callback", which takes no arg and return void
+   jmethodID midCallBack = (*env)->GetMethodID(env, thisClass, "callback", "()V");
+   if (NULL == midCallBack) return;
+   printf("In C, call back Java's callback()\n");
+   // Call back the method (which returns void), baed on the Method ID
+   (*env)->CallVoidMethod(env, thisObj, midCallBack);
+ 
+   jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,
+                               "callback", "(Ljava/lang/String;)V");
+   if (NULL == midCallBackStr) return;
+   printf("In C, call back Java's called(String)\n");
+   jstring message = (*env)->NewStringUTF(env, "Hello from C");
+   (*env)->CallVoidMethod(env, thisObj, midCallBackStr, message);
+ 
+   jmethodID midCallBackAverage = (*env)->GetMethodID(env, thisClass,
+                                  "callbackAverage", "(II)D");
+   if (NULL == midCallBackAverage) return;
+   jdouble average = (*env)->CallDoubleMethod(env, thisObj, midCallBackAverage, 2, 3);
+   printf("In C, the average is %f\n", average);
+ 
+   jmethodID midCallBackStatic = (*env)->GetStaticMethodID(env, thisClass,
+                                 "callbackStatic", "()Ljava/lang/String;");
+   if (NULL == midCallBackStatic) return;
+   jstring resultJNIStr = (*env)->CallStaticObjectMethod(env, thisClass, midCallBackStatic);
+   const char *resultCStr = (*env)->GetStringUTFChars(env, resultJNIStr, NULL);
+   if (NULL == resultCStr) return;
+   printf("In C, the returned string is %s\n", resultCStr);
+   (*env)->ReleaseStringUTFChars(env, resultJNIStr, resultCStr);
+}
+```
++ jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"**FUNCTION_NAME**", "**SIGNATURE**");
++ Lấy chữ ký của một **function**
+```
+4 javap -s -p TestJNICallBackMethod
+```
+
+Type Signature | Java Type
+---------------|------------
+Z|boolean
+B|byte
+C|char
+S|short
+I|int
+J|long
+F|float
+D|double
 
 ## Tham khảo
++ http://docs.oracle.com/javase/1.5.0/docs/guide/jni/spec/types.html#wp276
 + http://stuf.ro/calling-c-code-from-java-using-jni
 + https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html
