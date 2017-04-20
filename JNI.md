@@ -161,7 +161,10 @@ JNIEXPORT void JNICALL Java_TestJNICallBackMethod_nativeMethod
    (*env)->ReleaseStringUTFChars(env, resultJNIStr, resultCStr);
 }
 ```
-+ jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"**FUNCTION_NAME**", "**SIGNATURE**");
++ Lấy ra một **methodID**
+```
+jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"**FUNCTION_NAME**", "**SIGNATURE**");
+```
 + Lấy chữ ký của một **function**
 ```
 4 javap -s -p TestJNICallBackMethod
