@@ -167,7 +167,7 @@ jmethodID midCallBackStr = (*env)->GetMethodID(env, thisClass,"FUNCTION_NAME", "
 ```
 + Lấy chữ ký của một **function**
 ```
-4 javap -s -p TestJNICallBackMethod
+$ javap -s -p TestJNICallBackMethod
 ```
 
 Type Signature | Java Type
