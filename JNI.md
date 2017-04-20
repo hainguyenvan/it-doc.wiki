@@ -196,6 +196,7 @@ public class example.TestJNICallBackMethod {
 }
 ```
 + Type Signature
+
 Type Signature | Java Type
 ---------------|------------
 Z|boolean
