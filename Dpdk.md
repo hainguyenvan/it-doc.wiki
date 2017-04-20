@@ -19,6 +19,7 @@ $ make install T=$RTE_TARGET
 ```
 $ cd DPDK_ROOT/examples/helloworld
 # RTE_SDK=DPDK_ROOT make
+# ./build/helloworld
 ```
 
 ## Note
