@@ -22,8 +22,7 @@ $ cd DPDK_ROOT/examples/helloworld
 ```
 
 ## Note
-+ **Fix error**
-http://stackoverflow.com/questions/19077996/how-to-run-intel-dpdk-application-in-a-virtual-machine
++ **[FIx error](http://stackoverflow.com/questions/19077996/how-to-run-intel-dpdk-application-in-a-virtual-machine)**
 ```
 EAL: Detected lcore 0 as core 0 on socket 0
 EAL: Support maximum 128 logical core(s) by configuration.
