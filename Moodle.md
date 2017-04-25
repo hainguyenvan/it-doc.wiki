@@ -8,11 +8,13 @@ sudo apt-get install apache2 mysql-client mysql-server php7.0 libapache2-mod-php
 ```
 sudo apt-get install graphviz aspell php7.0-pspell php7.0-curl php7.0-gd php7.0-intl php7.0-mysql php7.0-xml php7.0-xmlrpc php7.0-ldap php7.0-zip
 ```
-+ ** Restart Apache so that the modules are loaded correctly**
+
++ **Restart Apache so that the modules are loaded correctly**
 ```
 sudo service apache2 restart
 ```
-+ ** We will be using Git install/update**
+
++ **We will be using Git install/update**
 ```
 sudo apt-get install git
 ```
@@ -65,10 +67,10 @@ sudo service mysql restart
 mysql -u root -p
 ```
 
-mysql>```CREATE DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;```
+```mysql>CREATE DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;```
 
 + Where it says "moodledude" and "passwordformoodledude" you should change to the username and password of your choosing.
-mysql>```create user 'moodleadmin'@'localhost' IDENTIFIED BY 'moodleadmin';```
-mysql>```GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDEX,ALTER ON moodle.* TO moodleadmin@localhost IDENTIFIED BY 'moodleadmin';```
-mysql>```quit;```
+```mysql>create user 'moodleadmin'@'localhost' IDENTIFIED BY 'moodleadmin';
+mysql>GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDEX,ALTER ON moodle.* TO moodleadmin@localhost IDENTIFIED BY 'moodleadmin';
+mysql>quit;```
 
