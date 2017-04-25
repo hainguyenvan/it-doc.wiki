@@ -80,3 +80,16 @@ mysql>quit;
 ## 6, References
 + https://docs.moodle.org/31/en/Step-by-step_Installation_Guide_for_Ubuntu
 
+## Note
++ Change Your localhost Moodle Admin Password
+```
+cd moodleroot // cd to wherever your install is at :)
+php admin/cli/reset_password.php // Run change pw script with PHP
+== Password reset == 
+enter username (manual authentication only)
+: admin
+Enter new password
+: **********
+Password changed
+```
+
