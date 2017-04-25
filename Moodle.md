@@ -66,11 +66,17 @@ sudo service mysql restart
 ```
 mysql -u root -p
 ```
-
-```mysql>CREATE DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;```
+```
+mysql>CREATE DATABASE moodle DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+```
 
 + Where it says "moodledude" and "passwordformoodledude" you should change to the username and password of your choosing.
-```mysql>create user 'moodleadmin'@'localhost' IDENTIFIED BY 'moodleadmin';
+```
+mysql>create user 'moodleadmin'@'localhost' IDENTIFIED BY 'moodleadmin';
 mysql>GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDEX,ALTER ON moodle.* TO moodleadmin@localhost IDENTIFIED BY 'moodleadmin';
-mysql>quit;```
+mysql>quit;
+```
+
+## 6, References
++ https://docs.moodle.org/31/en/Step-by-step_Installation_Guide_for_Ubuntu
 
