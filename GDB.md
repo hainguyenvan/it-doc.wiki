@@ -19,3 +19,7 @@
 ```
 (gdb) continue
 ```
++ Show call functions
+```
+(gdb) where
+```
