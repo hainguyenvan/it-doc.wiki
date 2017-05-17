@@ -53,6 +53,11 @@ find / -type f -name "FILE_NAME"
 ```
 $ whereis NAME
 ```
++ Hướng dẫn cài đặt **Geany**
+```
+# apt-get update
+# apt-get install geany
+```
 
 ### 2.Cài đặt subline text trên ubuntu
 + Cài đặt Sublime-Text-2
