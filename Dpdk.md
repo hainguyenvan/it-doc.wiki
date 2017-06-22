@@ -24,7 +24,7 @@ $ cd DPDK_ROOT/examples/helloworld
 
 ## Note
 + Ddpk hỗ trợ **Kernel version >= 2.6.34** : http://dpdk.org/doc/guides/linux_gsg/sys_reqs.html
-+ Khi cài Dpdk trên CentOS xét "CONFIG_RTE_KNI_KMOD=n"
++ Khi cài Dpdk trên CentOS xét *CONFIG_RTE_KNI_KMOD=n*
 ```
 $ cd DPDK_ROOT/config
 set CONFIG_RTE_KNI_KMOD=n
