@@ -23,6 +23,12 @@ $ cd DPDK_ROOT/examples/helloworld
 ```
 
 ## Note
++ Ddpk hỗ trợ **Kernel version >= 2.6.34** : http://dpdk.org/doc/guides/linux_gsg/sys_reqs.html
++ Khi cài Dpdk trên CentOS xét "CONFIG_RTE_KNI_KMOD=n"
+```
+$ cd DPDK_ROOT/config
+set CONFIG_RTE_KNI_KMOD=n
+```
 + **[FIx error](http://stackoverflow.com/questions/19077996/how-to-run-intel-dpdk-application-in-a-virtual-machine)**
 ```
 EAL: Detected lcore 0 as core 0 on socket 0
