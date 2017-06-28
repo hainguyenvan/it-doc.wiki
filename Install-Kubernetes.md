@@ -29,10 +29,17 @@ export SERVICE_CLUSTER_IP_RANGE=192.168.3.0/24
 export FLANNEL_NET=172.16.0.0/16
 ```
 
-+ **Step 4: Install kubernets**
++ **Step 4: Generate rsa key . This is needed for kubernete deployment**
+```
+# cd
+# ssh-keygen -t rsa
+# cat /root/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys
+```
+
++ **Step 5: Install kubernets**
 ```
 $ cd kubernetes/cluster
-$ KUBERNETES_PROVIDER=ubuntu ./kube-up.sh
+# KUBERNETES_PROVIDER=ubuntu ./kube-up.sh
 ```
 Note: Some of you may encounter following ssh related issues
 ```
@@ -44,22 +51,22 @@ Please start ssh-agent, add your identity, and retry.
 ```
 We can solve it by typing
 ```
-$ eval $(ssh-agent)
-$ KUBERNETES_PROVIDER=ubuntu ./kube-up.sh
+# eval $(ssh-agent)
+# KUBERNETES_PROVIDER=ubuntu ./kube-up.sh
 ```
 Install add-ons
 ```
 $ cd kubernetes/cluster/ubuntu
-$ KUBERNETES_PROVIDER=ubuntu ./deployAddons.sh
+# KUBERNETES_PROVIDER=ubuntu ./deployAddons.sh
 ```
 
-+ **Step 5: Copy binaries**
++ **Step 6: Copy binaries**
 Kubectl is the management tool for Kubernetes, we copy it to **/usr/local/bin** for later usage
 ```
-$ cp kubernetes/cluster/ubuntu/binaries/kubectl /usr/local/bin
+# cp kubernetes/cluster/ubuntu/binaries/kubectl /usr/local/bin
 ```
 
-+ **Step 6: Check install kubernetes**
++ **Step 7: Check install kubernetes**
 ```
 http://IP_K8_MASTER:8080/ui
 ```
