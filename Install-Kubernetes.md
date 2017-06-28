@@ -92,4 +92,5 @@ kubernetes-dashboard is running at http://10.211.55.10:8080/api/v1/proxy/namespa
 + https://amitkumardas.github.io/2016/10/19/kubernetes-travels-the-installation-story.html
 + https://railskey.wordpress.com/2016/05/28/installing-kubernetes-cluster-with-2-minions-on-ubuntu-to-manage-pods-and-services/
 + https://luanbn.wordpress.com/2016/05/10/kubernetes-cai-dat-kubernetes/
++ https://blog.eood.cn/kubernetes
 
