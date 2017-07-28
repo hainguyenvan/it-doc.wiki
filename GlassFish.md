@@ -31,3 +31,4 @@ https://github.com/dmatej/Glassfish/blob/master/v2/www/ja/downloads/quickstart/h
 
 ### 4. Tham khảo
 + http://o7planning.org/vi/10223/huong-dan-cai-dat-va-cau-hinh-glassfish-web-server
++ http://o7planning.org/en/10223/installing-and-configuring-glassfish-web-server
