@@ -23,5 +23,11 @@ asadmin start-domain domain1
 Dừng domain1 trên GlassFish Server:
 asadmin stop-domain domain1
 ```
-### 3. Tham khảo
+### 3. Deploy một ứng dụng web với GlassFish
++ Download ứng dụng "Hello World"
+```
+https://github.com/dmatej/Glassfish/blob/master/v2/www/ja/downloads/quickstart/hello.war
+```
+
+### 4. Tham khảo
 + http://o7planning.org/vi/10223/huong-dan-cai-dat-va-cau-hinh-glassfish-web-server
