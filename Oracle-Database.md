@@ -133,7 +133,126 @@ DECLARE LOCAL TEMPORARY TABLE table_name
   column_n datatype [ NULL | NOT NULL ]  
 );  
 ```
-### 3.
+### 3. Create View
++ Truy vấn dữ liệu trên Oracle
+```
+CREATE VIEW view_name AS  
+SELECT columns  
+FROM tables  
+WHERE conditions;  
+```
++ Update View
+```
+CREATE OR REPLACE VIEW view_name AS  
+SELECT columns  
+FROM table  
+WHERE conditions;   
+```
++ Drop View
+```
+DROP VIEW view_name;  
+```
+### 4. Oracle Query
+#### 4.1. Select
++ Select Query
+```
+SELECT expressions  
+FROM tables  
+WHERE conditions;
+```
+#### 4.2. Insert
++ Syntax: (Inserting a single record using the Values keyword)
+```
+INSERT INTO table  
+(column1, column2, ... column_n )  
+VALUES  
+(expression1, expression2, ... expression_n );
+```
++ Syntax: (Inserting multiple records using a Select statement)
+```
+INSERT INTO table  
+(column1, column2, ... column_n )  
+SELECT expression1, expression2, ... expression_n  
+FROM source_table  
+WHERE conditions;  
+```
++ Lấy về số lượng
+```
+SELECT count(*)  
+FROM customers  
+WHERE age > 20;
+```
++ Insert all
+```
+INSERT ALL  
+  INTO table_name (column1, column2, column_n) VALUES (expr1, expr2, expr_n)  
+  INTO table_name(column1, column2, column_n) VALUES (expr1, expr2, expr_n)  
+  INTO table_name (column1, column2, column_n) VALUES (expr1, expr2, expr_n)  
+SELECT * FROM dual;
+```
+#### 4.3. Update
++ Syntax:
+```
+UPDATE table1  
+SET column1 = (SELECT expression1  
+               FROM table2  
+               WHERE conditions)  
+WHERE conditions;   
+```
+#### 4.4. Delete
++ Syntax:
+```
+DELETE FROM table_name  
+WHERE conditions;   
+```
+#### 4.5. Truncate
++ Syntax:
+```
+TRUNCATE TABLE customers; 
+```
+### 5. Oracle Clauses
+#### 5.1. Distinct
++ Xóa những dữ liệu trùng
++ Syntax:
+```
+SELECT DISTINCT expressions  
+FROM tables  
+WHERE conditions; 
+```
+#### 5.2. Order By
++ Lệnh này dùng để  sắp xếp 
++ Syntax:
+```
+SELECT expressions  
+FROM tables  
+WHERE conditions  
+ORDER BY expression [ ASC | DESC ];   
+```
++ ASC: Sắp xếp tăng dần
++ DESC: Sắp xếp giảm dần
+#### 5.3. Group By
++ Nhóm nhiều trường dữ liệu lại thành một hoặc nhiều cột
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n,   
+aggregate_function (aggregate_expression)  
+FROM tables  
+WHERE conditions  
+GROUP BY expression1, expression2, ... expression_n;
+```
+#### 5.4. Having
++ Having sử dụng cùng với Group By để kiểm tra kết quả của lệnh Group By
+có phù hợp với điều kiện mà Having đưa ra hay không 
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n,   
+ aggregate_function (aggregate_expression)  
+FROM tables  
+WHERE conditions  
+GROUP BY expression1, expression2, ... expression_n  
+HAVING having_condition;  
+```
+
 
 ### Tham khảo
 + https://www.javatpoint.com/oracle-tutorial
