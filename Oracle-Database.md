@@ -35,7 +35,7 @@ CREATE TABLE customers
   CONSTRAINT customers_pk PRIMARY KEY (customer_id)  
 );  
 ```
-####2.2. Create Table as
+#### 2.2. Create Table as
 + Clone data từ bảng hiện tại ra bảng mới
 Syntax:
 ```
@@ -59,7 +59,7 @@ CREATE TABLE new_table
 AS (SELECT column_1, column2, ... column_n  
     FROM old_table_1, old_table_2, ... old_table_n); 
 ```
-####2.3. Alter Table
+#### 2.3. Alter Table
 + Lệnh này trong Oracle cho phép thêm, sửa, xóa một cột
 + Add column in a table
 ```
@@ -101,7 +101,7 @@ ALTER TABLE customers
 RENAME TO retailers;
 ```
 
-####2.4. Drop Table
+#### 2.4. Drop Table
 + Drop Table
 ```
 DROP TABLE customers;
@@ -110,7 +110,7 @@ DROP TABLE customers;
 ```
 DROP TABLE customers PURGE  
 ```
-####2.5. Global Temp Tables 
+#### 2.5. Global Temp Tables 
 + Bảng tạm cũng có thể coi như một bảng nhưng nó sẽ không có khóa ngoại đến các bảng khác
 + Syntax:
 ```
@@ -120,7 +120,7 @@ CREATE GLOBAL TEMPORARY TABLE students
   student_address varchar2(50)  
 );  
 ```
-####2.6. Local temporary Tables
+#### 2.6. Local temporary Tables
 + Có thể được ra trong một phiên làm việc
 VD: Khi chúng ta có nhiều truy cập vào một data thì chúng ta có thể tạo ra một bảng tạm và nó sẽ bị xóa đi khi
 chúng ta ngắt kết nối. Hay là quá trình đợi update data trên table
@@ -133,7 +133,7 @@ DECLARE LOCAL TEMPORARY TABLE table_name
   column_n datatype [ NULL | NOT NULL ]  
 );  
 ```
-###3.
+### 3.
 
-###Tham khảo
+### Tham khảo
 + https://www.javatpoint.com/oracle-tutorial
