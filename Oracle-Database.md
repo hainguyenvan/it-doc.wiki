@@ -252,7 +252,7 @@ WHERE conditions
 GROUP BY expression1, expression2, ... expression_n  
 HAVING having_condition;  
 ```
-
+### 6. Oracle Operators
 
 ### Tham khảo
 + https://www.javatpoint.com/oracle-tutorial
