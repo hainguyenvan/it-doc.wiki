@@ -5,4 +5,23 @@
 + JBoss
 
 ### 2. Cấu hình GlassFish
-
++ Download GlassFish
+```
+https://glassfish.java.net/download.html
+```
++ Cấu hình GlassFish
+```
+CD GLASSFISH_ROOT\glassfish-4.1\glassfish4\glassfish\config
+Add JAVA_HOME in file asenv.bat
+set JAVA_HOME=<Java_Location>
+```
++ Run GlassFish
+```
+CD GLASSFISH_ROOT\glassfish-4.1\glassfish4\bin
+Chạy domain1 trên GlassFish Server:
+asadmin start-domain domain1
+Dừng domain1 trên GlassFish Server:
+asadmin stop-domain domain1
+```
+### 3. Tham khảo
++ http://o7planning.org/vi/10223/huong-dan-cai-dat-va-cau-hinh-glassfish-web-server
