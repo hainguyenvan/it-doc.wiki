@@ -253,6 +253,86 @@ GROUP BY expression1, expression2, ... expression_n
 HAVING having_condition;  
 ```
 ### 6. Oracle Operators
+#### 6.1. Union
++ Union là toán tử mà gộp 2 hay nhiều kết quả của câu truy vấn selector. Nó sẽ loại bỏ nhưng kết quả trùng nhau
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n  
+FROM table1  
+WHERE conditions  
+UNION  
+SELECT expression1, expression2, ... expression_n  
+FROM table2  
+WHERE conditions; 
+```
++ Ex:
+```
+SELECT supplier_id, supplier_name  
+FROM suppliers  
+WHERE supplier_id <= 20  
+UNION  
+SELECT s_id, s_name  
+FROM shopkeepers  
+WHERE s_name = 'dhirubhai'  
+ORDER BY 1;  
+```
+#### 6.2. Union All
++ Lệnh này cũng giống như Union All nhưng nó sẽ không xóa đi **duplicate rows**
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n  
+FROM table1  
+WHERE conditions  
+UNION ALL  
+SELECT expression1, expression2, ... expression_n  
+FROM table2  
+WHERE conditions; 
+```
+#### 6.3. Intersect
++ Lấy phần giao nhau
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n  
+FROM table1  
+WHERE conditions  
+INTERSECT  
+SELECT expression1, expression2, ... expression_n  
+FROM table2  
+WHERE conditions;
+```
+#### 6.4. Minus
++ Syntax:
+```
+SELECT expression1, expression2, ... expression_n  
+FROM table1  
+WHERE conditions  
+MINUS  
+SELECT expression1, expression2, ... expression_n  
+FROM table2  
+WHERE conditions;  
+```
++ Phép toán này chỉ lấy phần data mà chỉ có trong table1 mà không có trong table2
+### 7. Joins
++ Phép toán Joins sử dụng để gộp nhiều rows from của 2 hoặc nhiều bảng lại với nhau
+#### 7.1. Inner Join
++ Syntax:
+```
+SELECT suppliers.supplier_id, suppliers.supplier_name, order1.order_number  
+FROM suppliers   
+INNER JOIN order1  
+ON suppliers.supplier_id = order1.supplier_id; 
+```
+#### 7.2. Outer Join
++ Left Outer Join
+```
+SELECT columns  
+FROM table1  
+LEFT [OUTER] JOIN table2  
+ON table1.column = table2.column;
+```
++ Right Outer Join
+
+
 
 ### Tham khảo
 + https://www.javatpoint.com/oracle-tutorial
