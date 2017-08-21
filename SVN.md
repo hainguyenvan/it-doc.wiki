@@ -1,6 +1,7 @@
 ### 1. Install SVN
 + Windows: https://tortoisesvn.net/downloads.html
 + Ubuntu
++ Create repository test: https://riouxsvn.com/
 
 ### 2. Command SVN
 
