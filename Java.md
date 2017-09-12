@@ -38,5 +38,31 @@ echo $JAVA_HOME
 sudo apt-get purge openjdk*
 sudo apt-get purge icedtea-* openjdk-*
 ```
+### 4. Java 101
+#### 1. Cú pháp Java
++ Đối tượng: Đối tượng có trạng thái và hành vi
++ Lớp: Một lớp có thể được định nghĩa như một bản thiết kế, mẫu mà có thể mô tả các trạng thái, hành vi của các đối tượng
++ Biến: Mỗi đội tượng có một tập các biến duy nhất. Mỗi trạng của đối tượng được khởi tạo bởi các giá trị và gán với những biến
++ Tên Class: Tất cả tên class trong Java nên viết hoa chữ cái đầu tiên và là một danh từ
++ Tên Interface: Nên bắt đầu bằng một chữ hoa và là một tính từ, ví dụ: Runnable,ActionListencer...
++ Tên biến: Nên bắt đầu với chữ thường
++ Tên package: Nên bắt đầu với chữ thường
++ Tên hằng: Nên bắt đầu với chữ hoa
++ Tên file: Gần giống tên class
++ Định danh (Identigfer)
+  * Tất cả các idenfier nên bắt đầu với một chữ cái (A tới Z hoặc a tới z), ký tự ($) hoặc ký tự gạch dưới(_)
+  * Sau kí tự đầu tiên có thể là bất kỳ ký tự nào
+  * Những key word trong Java không thể được sử dụng như một identifier
+  * Các identifier phân biệt chữ hoa chữ thường
++ Modifier trong Java
+  * Access Modifier: Bao gồm default, public, protected, private
+  * Non-access Modifier: Bao gôm final, abstract, strictfp
++ Biến trong Java
+  * Biến local
+  * Biến của class (biến static)
+  * Biến đối tượng (không phải biến static)
++ Mảng trong Java: Mảng là đối tượng lưu trữ nhiều biến với chung một kiểu dữ liệu
++ Java Enums: Các biến trong danh sách được liệt kê gọi là enums
+
 
 
