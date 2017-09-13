@@ -185,3 +185,96 @@ AngularJS là một thư viện của JavaScript. Nó có các thành phần ch�
 </body>
 </html>
 ```
+### 6. Table
++ Create file **example_table.html**
+```
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Example Table</title>
+	<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
+	<style type="text/css">
+		table, th , td {
+			border: 1px solid grey;
+		  	border-collapse: collapse;
+		  	padding: 5px;
+		}
+		table tr:nth-child(odd) {
+		  background-color: #f2f2f2;
+		}
+		table tr:nth-child(even) {
+		  background-color: #ffffff;
+		}
+	</style>
+</head>
+<body>
+	<h2>Example Create Table</h2>
+	<div ng-app="appAngular" ng-controller="controlStudent">
+		<table border="0">
+			<tr>
+				<td>
+					Firt Name: 
+				</td>
+				<td>
+					<input type="text" ng-model="student.firtName">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Last Name: 
+				</td>
+				<td>
+					<input type="text" ng-model="student.lastName">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Full Name: 
+				</td>
+				<td>
+					<input type="text" ng-model="student.getFullName()">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Subject: 
+				</td>
+				<td>
+					<table>
+						<tr>
+							<th>
+								Full Name
+							</th>
+							<th>
+								Test Point
+							</th>
+						</tr>
+						<tr ng-repeat="course in student.courses">
+							<td>{{course.subject}}</td>
+							<td>{{cource.point}}</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+	</div>
+	<script type="text/javascript">
+		var appAngular = angular.module("appAngular",[]);
+		appAngular.controller("controlStudent",function($scope){
+			$scope.student = {
+				firtName:'Hai',
+				lastName:'Nguyen Van',
+				courses:[
+					{subject:'Subject1', point:'10'},
+					{subject:'Subject2', point:'9'},
+					{subject:'Subject3', point:'9'}
+				],
+				getFullName: function(){
+					return $scope.student.firtName + ' ' + $scope.student.lastName;
+				}
+			}
+		});
+	</script>
+</body>
+</html>
+```
