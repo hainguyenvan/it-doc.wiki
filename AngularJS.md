@@ -47,7 +47,7 @@ AngularJS là một thư viện của JavaScript. Nó có các thành phần ch�
 </body>
 </html>
 ```
-4. Ng-Controller
+### 4. Ng-Controller
 + Tạo một file **example_controller**
 ```
 <!DOCTYPE html>
@@ -70,6 +70,113 @@ AngularJS là một thư viện của JavaScript. Nó có các thành phần ch�
 				firtName: "Hai",
 				lastName: "Nguyen Van",
 				getFullName: function(){
+					return $scope.student.firtName + " " + $scope.student.lastName;
+				}
+			}
+		});
+	</script>
+</body>
+</html>
+```
+### 5. Filter
++ Tạo một filer **example_filer.html**
+```
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Example Filter</title>
+	<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
+</head>
+<body>
+	<h2>Example Filter</h2>
+	<div ng-app="appAngular" ng-controller="controlStudent">
+		<table border="0">
+			<tr>
+				<td>
+					Firt Name:
+				</td>
+				<td>
+					<input type="text" ng-model="student.firtName">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Last Name:
+				</td>
+				<td>
+					<input type="text" ng-model="student.lastName">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Cost Course:
+				</td>
+				<td>
+					<input type="text" ng-model="student.cost">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Course:
+				</td>
+				<td>
+					<input type="text" ng-model="course">
+				</td>
+			</tr>
+		</table>
+		</br>
+		<table border="0">
+			<tr>
+				<td>
+					Lowercase Full Name:
+				</td>
+				<td>
+					{{ student.getFullName() | uppercase}}
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Full Name:
+				</td>
+				<td>
+					{{ student.getFullName() | lowercase}}
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Cost Course:
+				</td>
+				<td>
+					{{ student.cost | currency}}
+				</td>
+			</tr>
+			<tr>
+				<td>
+					Course:
+				</td>
+				<td>
+					<ul>
+						<li ng-repeat="tmp in student.courses | filter: course | orderBy: 'point'">
+							{{'Subject: ' + tmp.subject + ' , Point: ' + tmp.point}}
+						</li>
+					</ul>
+				</td>
+			</tr>
+		</table>
+	</div>
+	<script type="text/javascript">
+		var appAngular = angular.module("appAngular",[]);
+		appAngular.controller('controlStudent',function($scope){
+			$scope.student= {
+				firtName: "",
+				lastName: "",
+				cost:"",
+				courses: [
+					{subject:'Subject 1', point:'9'},
+					{subject:'Subject 2', point:'8'},
+					{subject:'Subject 3', point:'10'}
+				],
+				getFullName: function() {
 					return $scope.student.firtName + " " + $scope.student.lastName;
 				}
 			}
