@@ -47,3 +47,34 @@ AngularJS là một thư viện của JavaScript. Nó có các thành phần ch�
 </body>
 </html>
 ```
+4. Ng-Controller
++ Tạo một file **example_controller**
+```
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Example Controller</title>
+	<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.4/angular.min.js"></script>
+</head>
+<body>
+	<h1>Example Controller</h1>
+	<div ng-app="appAngular" ng-controller="controlStudent">
+		<p> Firt Name: <input type="text" ng-model="student.firtName"></p>
+		<p> Last Name: <input type="text" ng-model="student.lastName"></p>
+		<p> Full Name: {{student.getFullName()}}</p>
+	</div>
+	<script type="text/javascript">
+		var appAngular = angular.module('appAngular',[]);
+		appAngular.controller('controlStudent', function($scope){
+			$scope.student = {
+				firtName: "Hai",
+				lastName: "Nguyen Van",
+				getFullName: function(){
+					return $scope.student.firtName + " " + $scope.student.lastName;
+				}
+			}
+		});
+	</script>
+</body>
+</html>
+```
