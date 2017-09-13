@@ -66,7 +66,7 @@ or
 $ docker version
 ```
 
-### 2.Docker 
+### 2.Docker
 #### Tạo ứng dựng hello với docker
 + Chạy ứng dụng hello world
 ```
