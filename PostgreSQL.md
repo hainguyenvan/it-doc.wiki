@@ -27,5 +27,9 @@ CREATE TABLE SBPLN(
    PRIMARY KEY(HOUSE_CODE,COMPANY_CODE,BP_NUMBER,BP_COUNT)
 );
 ```
+### 2. Insert dữ liệu vào bảng
+```
+INSERT INTO SBPLN (HOUSE_CODE,COMPANY_CODE,BP_NUMBER,BP_COUNT) VALUES ('4', '4','4', '4');
+```
 ### Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
