@@ -1,4 +1,10 @@
-### 1. Tạo bảng trong PostgreSql
+### 1. PostgreSql 101
++ Kiểm tra version PostgreSql
+```
+$ psql -V
+```
+
+### 2. Tạo bảng trong PostgreSql
 ```
 CREATE TABLE SBPLN(
    HOUSE_CODE VARCHAR(3)  NOT NULL,
