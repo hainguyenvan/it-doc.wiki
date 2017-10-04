@@ -136,13 +136,5 @@ assert.equal({a: {b: 1}}, {a: {b: 1}});
 #### Addon C/C++
 + https://nodejs.org/dist/latest-v4.x/docs/api/addons.html
 
-
-
-
-
-
-
-
-
 ### Tham khảo
 + http://www.tutorialspoint.com/nodejs
