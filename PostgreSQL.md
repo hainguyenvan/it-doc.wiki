@@ -22,7 +22,7 @@ $ psql mydb
 ```
 \q
 ```
-### 2. Tạo bảng trong PostgreSql
++ Tạo bảng trong PostgreSql
 ```
 CREATE TABLE SBPLN(
    HOUSE_CODE VARCHAR(3)  NOT NULL,
@@ -51,9 +51,19 @@ CREATE TABLE SBPLN(
    PRIMARY KEY(HOUSE_CODE,COMPANY_CODE,BP_NUMBER,BP_COUNT)
 );
 ```
-### 2. Insert dữ liệu vào bảng
++ Insert dữ liệu vào bảng
 ```
 INSERT INTO SBPLN (HOUSE_CODE,COMPANY_CODE,BP_NUMBER,BP_COUNT) VALUES ('4', '4','4', '4');
 ```
-### Cài đặt PostgreSQL trên Ubuntu
++ Xóa bảng
+```
+DROP TABLE TABLE_NAME;
+```
+
+### 2. Một số kiểu dữ liệu trong PostgreSql
++ varchar(80): Có thể lưu được một chuỗi có tối đa 80 ký tự
++ int: Kiểu dữ liệu số nguyên
++ real: Kiểu dữ liệu dấu phẩy động: float,...
+
+### 3. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
