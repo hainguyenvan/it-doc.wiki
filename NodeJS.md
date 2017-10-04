@@ -1,9 +1,4 @@
-### 1.Giới thiệu NodeJS
-+ Node.js là một Framework mạnh mẽ dựa trên nền tảng Google Chrome Javascript V8 Engine.
-+ Node.js được dùng để phát triển các ứng dụng hướng nhiều đến I/O trên nền tảng web như Video Streaming Site, các ứng dụng Single-page App hay các ứng dụng web khác.
-+ Node.js hoàn toàn mã nguồn mở, miễn phí và được sử dụng bởi hàng ngàn lập trình viên trên toàn thế giới.
-
-### 2.Cài đặt NodeJS
+### 1. Cài đặt NodeJS
 #### Ubuntu
 + Chạy câu lệnh sau
 ```
@@ -20,7 +15,7 @@ node -v
 npm -v
 ```
 
-### 3.Tạo một ứng dụng "Hello Word"
+### 2. Tạo một ứng dụng "Hello Word"
 #### Tạo một ứng dụng "Hello Word" đầu tiên
 + Tạo một file "main.js" có nội dung như sau:
 ```
@@ -58,7 +53,7 @@ node http.js
 http://127.0.0.1:8081/
 ```
 
-### 4.Debug NodeJs
+### 3. Debug NodeJs
 + https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
 + https://nodejs.org/api/debugger.html
 #### 4.1.Debug NodeJs bằng devtool
@@ -92,10 +87,7 @@ debug> repl
 sb(THAM_SO_1,THAM_SO_2)
 ```
 
-
-
-
-### 5.NodeJs command line
+### 4. NodeJs command line
 + Chạy câu lênh sau để vào command line của NodeJs
 ```
 node
