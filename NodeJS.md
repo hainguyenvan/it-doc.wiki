@@ -56,7 +56,7 @@ http://127.0.0.1:8081/
 ### 3. Debug NodeJs
 + https://mattdesl.svbtle.com/debugging-nodejs-in-chrome-devtools
 + https://nodejs.org/api/debugger.html
-#### 4.1.Debug NodeJs bằng devtool
+#### 3.1. Debug NodeJs bằng devtool
 + Cài đặt đặt "devtool"
 ```
 sudo npm install -g devtool
@@ -65,11 +65,11 @@ sudo npm install -g devtool
 ```
 devtool app.js
 ```
-#### 4.2.Debug bằng "WebStorm"
+#### 3.2. Debug bằng "WebStorm"
 + Ngoài ra cũng có thể debug bằng "WebStorm"
   + https://www.jetbrains.com/webstorm/download/download-thanks.html
 
-#### 4.3.Debug bằng teminal trên Ubuntu
+#### 3.3. Debug bằng teminal trên Ubuntu
 + Chạy câu lện sau để debug
 ```
 node debug myscript.js
@@ -97,7 +97,7 @@ node
 >1+1
 ```
 
-### 6.Quản lý gói với "npm"
+### 5. Quản lý gói với "npm"
 + Cài đặt "npm"
 ```
 sudo npm install npm -g
@@ -106,7 +106,7 @@ sudo npm install npm -g
 ```
 npm -v
 ```
-### 7.NodeJS
+### 6 .NodeJS
 #### Assert 
 + assert(TRUE):Kiểm tra xem giá trị có bằng True hay không nếu là True thì khồng có lỗi còn không sẽ báo lỗi khi thực thi 
 ```
