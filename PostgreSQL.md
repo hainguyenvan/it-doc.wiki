@@ -3,7 +3,25 @@
 ```
 $ psql -V
 ```
-
++ Tạo data base
+```
+$ sudo -i -u postgers
+$ createdb mydb
+```
++ Xóa data base
+```
+$ sudo -i -u postgres
+$ dropdb mydb
+```
++ Đăng vào data base
+```
+$ sudo -i -u postgres
+$ psql mydb
+```
++ Thoát khỏi đăng nhập trong data base
+```
+\q
+```
 ### 2. Tạo bảng trong PostgreSql
 ```
 CREATE TABLE SBPLN(
