@@ -64,6 +64,7 @@ DROP TABLE TABLE_NAME;
 + varchar(80): Có thể lưu được một chuỗi có tối đa 80 ký tự
 + int: Kiểu dữ liệu số nguyên
 + real: Kiểu dữ liệu dấu phẩy động: float,...
++ point: Yêu cầu một cặp tọa độ đầu vào: (19.00,12.00)
 
 ### 3. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
