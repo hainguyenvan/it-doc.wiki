@@ -91,6 +91,20 @@ DROP TABLE TABLE_NAME;
 template1=# CREATE USER USER1 WITH PASSWORD 'USER1';
 ```
 + Tham khảo: https://www.cyberciti.biz/faq/howto-add-postgresql-user-account/
+### 5. Cấu hình PostgresSql để kết nối với bên ngoài\
++ Thêm cấu hình vào file **/etc/postgresql/9.6/main/postgresql.conf**
+```
+listen_addresses = '*'
+```
++ Thêm cấu hình sau vào file **/etc/postgresql/9.6/main/pg_hba.conf**. Nó cho phép tất cả user có thể truy caaphj vào database với mật khẩu đã bị mã hóa đi.
+```
+# TYPE DATABASE USER CIDR-ADDRESS  METHOD
+host  all  all 0.0.0.0/0 md5
+```
++ Restart PostgresSql
+```
+$ sudo service postgresql restart
+```
 
 ### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
