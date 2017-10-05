@@ -105,6 +105,11 @@ host  all  all 0.0.0.0/0 md5
 ```
 $ sudo service postgresql restart
 ```
+### 6. Cấp quyền tạo database cho một user
+```
+$ sudo -i -u postgers
+ALTER USER USER_NAME CREATEDB;
+```
 
 ### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
