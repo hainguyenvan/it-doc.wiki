@@ -72,5 +72,24 @@ DROP TABLE TABLE_NAME;
 + real: Kiểu dữ liệu dấu phẩy động: float,...
 + point: Yêu cầu một cặp tọa độ đầu vào: (19.00,12.00)
 
-### 3. Cài đặt PostgreSQL trên Ubuntu
+### 3. Thêm tài khoản login trong PostgresSql
++ Thêm người dùng linux
+```
+# adduser USER1
+# passwd USER1
+```
++ Đăng nhập vào PostgreSql
+```
+# su - postgres
+```
++ Kết nối đến một database Server
+```
+# psql template1
+```
++ Thêm người dùng PostgreSql
+```
+template1=# CREATE USER USER1 WITH PASSWORD 'USER1';
+```
+
+### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
