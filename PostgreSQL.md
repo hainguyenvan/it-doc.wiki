@@ -3,6 +3,12 @@
 ```
 $ psql -V
 ```
++ Cài đăt PostgreSql
+```
+$ sudo apt-get install pgadmin3
+or
+$ sudo apt-get install pgadmin3
+```
 + Tạo data base
 ```
 $ sudo -i -u postgers
