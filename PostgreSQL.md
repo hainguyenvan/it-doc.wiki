@@ -90,6 +90,7 @@ DROP TABLE TABLE_NAME;
 ```
 template1=# CREATE USER USER1 WITH PASSWORD 'USER1';
 ```
++ Tham khảo: https://www.cyberciti.biz/faq/howto-add-postgresql-user-account/
 
 ### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
