@@ -110,6 +110,18 @@ $ sudo service postgresql restart
 $ sudo -i -u postgers
 ALTER USER USER_NAME CREATEDB;
 ```
-
+### 7. PostgreSql 101
++ Sử dụng kiểu chkpass trong postgre
+```
+$ sudo -i -u postgres
+$ psql NAME_DATABASE
+mapartment=# CREATE EXTENSION chkpass;
+```
++ Sử dụng uuid
+```
+$ sudo -i -u postgres
+$ psql NAME_DATABASE
+mapartment=# CREATE EXTENSION pgcrypto;
+```
 ### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
