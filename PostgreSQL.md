@@ -7,7 +7,7 @@ $ psql -V
 ```
 $ sudo apt-get install pgadmin3
 or
-$ sudo apt-get install pgadmin3
+$ sudo apt-get install pgadmin4
 ```
 + Tạo data base
 ```
