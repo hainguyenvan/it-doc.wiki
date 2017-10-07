@@ -36,6 +36,18 @@ $ react-native init AwesomeProject
 $ cd AwesomeProject
 $ react-native run-android
 ```
+### 6. React Native 101
++ Change name app:https://stackoverflow.com/questions/38580858/how-to-change-display-name-of-an-app-in-react-native
+```
+IOS
+Goto ios/<Appname>/Info.plist and edit the $(PRODUCT_NAME) to change the display name
+<key>CFBundleName</key>
+<string>$(PRODUCT_NAME)</string>
+
+Android
+Goto res/value/strings.xml and edit the APP_NAME to change the name
+<string name="app_name">APP_NAME</string>
+```
 
 http://stackoverflow.com/questions/41181412/unable-to-build-react-native-2-project-to-phone
 http://stackoverflow.com/questions/9350666/how-to-usb-connect-android-devices-with-adb-under-ubuntu
