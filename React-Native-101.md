@@ -11,3 +11,18 @@ Fix
 1:- close the Terminal. 
 2:- close the application in a device. And rebuild the application it will work.
 ```
++ Error **Building and installing the app on the device**
+```
+jax$  react-native run-android
+Starting JS server...
+Building and installing the app on the device (cd android && ./gradlew installDebug...
+
+Could not install the app on the device, read the error above for details.
+Make sure you have an Android emulator running or a device connected and have
+set up your Android development environment:
+https://facebook.github.io/react-native/docs/android-setup.html
+Ref:
+https://github.com/facebook/react-native/issues/8868
+Fix:
+$ chmod 755 android/gradlew
+```
