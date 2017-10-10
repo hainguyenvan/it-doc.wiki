@@ -38,3 +38,24 @@ fetch("http://192.168.100.4/myshop/api/index.php").then((response) => response.j
             console.log(error);
         });
 ```
++ POST
+```
+fetch("http://192.168.100.4/myshop/api/demo101.php", {
+            method: 'POST',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                'num1': this.state.num1,
+                'num2': this.state.num2,
+            })
+        }).then((response) => response.json()).then((responseJson) => {
+            console.log(responseJson);
+            this.setState({
+                result: responseJson.value
+            });
+        }).catch((error) => {
+            console.log(error)
+        });
+```
