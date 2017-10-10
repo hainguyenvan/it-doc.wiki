@@ -26,3 +26,15 @@ https://github.com/facebook/react-native/issues/8868
 Fix:
 $ chmod 755 android/gradlew
 ```
+### 3. Get dữ liệu từ API
++ GET
+```
+fetch("http://192.168.100.4/myshop/api/index.php").then((response) => response.json()).then((responseJson) => {
+            console.log(responseJson);
+            this.setState({
+                dataSource: this.state.dataSource.cloneWithRows(responseJson)
+            });
+        }).catch((error) => {
+            console.log(error);
+        });
+```
