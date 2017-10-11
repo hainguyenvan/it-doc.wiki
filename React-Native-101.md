@@ -106,3 +106,55 @@ export default class DemoSlideMenu extends Component {
 }
 ```
 + Ref: https://github.com/root-two/react-native-drawer
+### 5. Tạo một tabbar
++ Install lib
+```
+$ import TabNavigator from 'react-native-tab-navigator'
+```
++ Ex:
+```
+import React, {Component} from 'react';
+import {
+    View,
+    Text,
+    StyleSheet,
+    TouchableOpacity,
+    Image
+} from 'react-native';
+
+import TabNavigator from 'react-native-tab-navigator';
+
+export default class DemoTabbar extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            selectedTab: 'home'
+        }
+        homeBlack = require('../icon/home_black.png');
+        homeGreen = require('../icon/home_green.png');
+    }
+
+    render() {
+        return (
+            <TabNavigator>
+                <TabNavigator.Item
+                    selected={this.state.selectedTab === 'home'}
+                    title="Home"
+                    badgeText="1"
+                    renderIcon={() => <Image source={homBlack}/>}
+                    renderSelectedIcon={() => <Image source={homeGreen}/>}
+                    onPress={() => this.setState({selectedTab: 'home'})}>
+                    <View style={{backgroundColor: 'yellow', flex: 1}}></View>
+                </TabNavigator.Item>
+                <TabNavigator.Item
+                    selected={this.state.selectedTab === 'shop'}
+                    title="Shop"
+                    onPress={() => this.setState({selectedTab: 'shop'})}>
+                    <View style={{backgroundColor: 'red', flex: 1}}></View>
+                </TabNavigator.Item>
+            </TabNavigator>
+        );
+    }
+}
+```
++ Ref: https://github.com/happypancake/react-native-tab-navigator
