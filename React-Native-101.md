@@ -59,3 +59,50 @@ fetch("http://192.168.100.4/myshop/api/demo101.php", {
             console.log(error)
         });
 ```
+### 4. Tạo Slide Menu
++ Install lib
+```
+$ npm install --save react-native-drawer
+```
++ Ex:
+```
+import React, {Component} from 'react';
+import {
+    View,
+    Text,
+    StyleSheet,
+    TouchableOpacity
+} from 'react-native';
+
+import Drawer from 'react-native-drawer'
+
+export default class DemoSlideMenu extends Component {
+    closeControlPanel = () => {
+        this._drawer.close()
+    };
+    openControlPanel = () => {
+        this._drawer.open()
+    };
+
+    render() {
+        return (
+            <Drawer
+                openDrawerOffset={0.3}
+                tapToClose={true}
+                ref={(ref) => this._drawer = ref}
+                content={
+                    <View style={{flex: 1, backgroundColor: 'yellow'}}>
+                        <Text>Left menu</Text>
+                    </View>
+                }>
+                <View style={{flex: 1, backgroundColor: 'red'}}>
+                    <TouchableOpacity onPress={this.openControlPanel.bind(this)}>
+                        <Text>Open menu</Text>
+                    </TouchableOpacity>
+                </View>
+            </Drawer>
+        );
+    }
+}
+```
++ Ref: https://github.com/root-two/react-native-drawer
