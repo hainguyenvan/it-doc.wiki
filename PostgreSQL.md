@@ -123,5 +123,23 @@ $ sudo -i -u postgres
 $ psql NAME_DATABASE
 mapartment=# CREATE EXTENSION pgcrypto;
 ```
+### 8. Clause
++ LIKE 'Pa%': Tìm kiếm tất cả các từ bắt đầu bằng **Pa*8
+```
+testdb=# SELECT * FROM COMPANY WHERE NAME LIKE 'Pa%';
+```
++ IN ( 25, 27 ):  Tìm trong khoảng
+```
+testdb=# SELECT * FROM COMPANY WHERE AGE IN ( 25, 27 );
+```
++ NOT IN ( 25, 27 ): Tìm ngoài khoảng
+```
+testdb=# SELECT * FROM COMPANY WHERE AGE NOT IN ( 25, 27 );
+```
++ BETWEEN 25 AND 27: Tìm trong khoảng (25, 27)
+```
+testdb=# SELECT * FROM COMPANY WHERE AGE BETWEEN 25 AND 27;
+```
++ 
 ### 4. Cài đặt PostgreSQL trên Ubuntu
 + https://www.postgresql.org/download/linux/ubuntu/
