@@ -158,3 +158,6 @@ export default class DemoTabbar extends Component {
 }
 ```
 + Ref: https://github.com/happypancake/react-native-tab-navigator
+
+### 6. Tạo một navigator
++ Ref:https://github.com/dayitv89/react-native-stacknavigator-demo/blob/master/index.ios.js
