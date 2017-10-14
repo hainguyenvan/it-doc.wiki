@@ -208,5 +208,4 @@ export default class Category extends Component {
     }
 }
 ```
-+ EX:
 + Ref:https://github.com/leecade/react-native-swiper
