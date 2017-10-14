@@ -161,3 +161,52 @@ export default class DemoTabbar extends Component {
 
 ### 6. Tạo một navigator
 + Ref:https://github.com/dayitv89/react-native-stacknavigator-demo/blob/master/index.ios.js
+
+### 7. Demo Swiper
++ Install
+```
+$ npm i react-native-swiper --save
+```
+```
+import React, {Component} from 'react';
+import {View, Text, Image} from 'react-native';
+import Swiper from 'react-native-swiper';
+
+import styles from './HomeStyle';
+import appStyles from '../../../AppStyle';
+
+import Constants from '../../../Constants';
+
+import imgLittle from '../../../../media/tmp/little.jpg';
+import imgMaxi from '../../../../media/tmp/maxi.jpg';
+import imgMidi from '../../../../media/tmp/midi.jpg';
+import imgParty from '../../../../media/tmp/party.jpg';
+
+export default class Category extends Component {
+    render() {
+        return (
+            <View style={[appStyles.whiteBackgroundColor, styles.categoryContainer]}>
+                <View style={styles.categoryWrapTxt}>
+                    <Text style={appStyles.txtCategory}>{Constants.CATEGORY}</Text>
+                </View>
+                <Swiper style={styles.categorySwiper}>
+                    <Image source={imgLittle} style={styles.categoryImg}>
+                        <Text style={styles.categoryTxt}>Lite Dress</Text>
+                    </Image>
+                    <Image source={imgMaxi} style={styles.categoryImg}>
+                        <Text style={styles.categoryTxt}>Maxi Dress</Text>
+                    </Image>
+                    <Image source={imgMidi} style={styles.categoryImg}>
+                        <Text style={styles.categoryTxt}>Midi Dress</Text>
+                    </Image>
+                    <Image source={imgParty} style={styles.categoryImg}>
+                        <Text style={styles.categoryTxt}>Party Dress</Text>
+                    </Image>
+                </Swiper>
+            </View>
+        );
+    }
+}
+```
++ EX:
++ Ref:https://github.com/leecade/react-native-swiper
