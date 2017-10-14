@@ -209,3 +209,186 @@ export default class Category extends Component {
 }
 ```
 + Ref:https://github.com/leecade/react-native-swiper
+
+### 7. Taọ một List View Grid
+Ex:
+```
+import React, {Component} from 'react';
+import {
+    StyleSheet,
+    Text,
+    View,
+    Image,
+    ListView,
+    Dimensions
+} from 'react-native';
+
+const {height, width} = Dimensions.get('window');
+
+export default class DemoGrid extends Component {
+    constructor(props) {
+        super(props);
+        data = [
+            {
+                "title": "'Hôn thê tin đồn' của Cường Đô La nóng bỏng cỡ nào?",
+                "description": "Đàm Thu Trang, cái tên thường xuyên được nhắc cùng Cường Đô La thời gian gần đây, có hình thể rất gợi cảm.",
+                "link": "http://vietnamnet.vn/vn/giai-tri/the-gioi-sao/hon-the-tin-don-cua-cuong-do-la-nong-bong-co-nao-402819.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/05/13/20171005134731-ava.jpg"
+            },
+            {
+                "title": "NSND Lan Hương bức xúc vì diễn viên Quốc Tuấn bị gọi là Chí Phèo",
+                "description": "Dẫn link bài viết diễn viên Quốc Tuấn bị lãnh đạo mới của Hãng phim truyện Việt Nam gọi là Chí Phèo trên trang cá nhân, NSND Lan Hương tỏ ra vô cùng bức xúc",
+                "link": "http://vietnamnet.vn/vn/giai-tri/phim/nsnd-lan-huong-buc-xuc-vi-dien-vien-quoc-tuan-bi-goi-la-chi-pheo-403361.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/09/20171008091316-photo-1-1506170106391.jpg"
+            },
+            {
+                "title": "HHHV 2017: Phạm Hương bực mình vì nhiều thí sinh vô kỷ luật",
+                "description": "&#160;Mai Ngô tỏ thái độ bất mãn khi Hoa hậu Phạm Hương nhắc nhở vì tự ý bỏ đi lúc đang tập luyện.",
+                "link": "http://vietnamnet.vn/vn/giai-tri/thoi-trang/hhhv-2017-pham-huong-buc-minh-vi-nhieu-thi-sinh-vo-ky-luat-403346.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/07/20171008073329-1.jpg"
+            },
+            {
+                "title": "Quang Hà quỳ gối xin Hoài Linh tha thứ",
+                "description": "Quang Hà đã phải quỳ gối xuống xin lỗi Hoài Linh vì trót lăng nhăng sau ngày cưới",
+                "link": "http://vietnamnet.vn/vn/giai-tri/di-san-my-thuat-san-khau/quang-ha-quy-goi-xin-hoai-linh-tha-thu-403344.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/07/20171008072832-cliphoailinh.jpg"
+            },
+            {
+                "title": "Những biến cố cay đắng đầy nước mắt trong đời danh ca Thanh Hà",
+                "description": "Ca sĩ Thanh Hà dù sở hữu sự nghiệp vững vàng nhưng chuyện đời lại lận đận. Ngoài 40 mới biết mẹ ruột là ai, yêu người kém 12 tuổi&#160;Thanh Hà vẫn tiết lộ còn day dứt mãi chuyện ly hôn chồng từ tuổi 28",
+                "link": "http://vietnamnet.vn/vn/giai-tri/truyen-hinh/nhung-bien-co-cay-dang-day-nuoc-mat-trong-doi-danh-ca-thanh-ha-402852.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/06/13/20171006135024-a.jpg"
+            },
+            {
+                "title": "Nam người mẫu tự tử ở tuổi 22",
+                "description": "Người mẫu Lee Ui Soo đã qua đời ngày 6/10. Nguyên nhân dẫn đến cái chết được xác định là tự tử",
+                "link": "http://vietnamnet.vn/vn/giai-tri/the-gioi-sao/nam-nguoi-mau-tu-tu-o-tuoi-22-403392.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/15/20171008151021-1.jpg"
+            },
+            {
+                "title": "Hoàng Thùy Linh giờ ra sao sau scandal chấn động showbiz 10 năm trước?",
+                "description": "Hoàng Thùy Linh giờ đây đã trưởng thành sau nhiều hào quang xen lẫn nước mắt kể từ khi clip cá nhân của cô xuất hiện trên mạng đã làm thay đổi hoàn toàn sự nghiệp của cô gái sinh năm 1988",
+                "link": "http://vietnamnet.vn/vn/giai-tri/the-gioi-sao/hoang-thuy-linh-gio-ra-sao-sau-scandal-chan-dong-showbiz-10-nam-truoc-402951.html",
+                "pubDate": "07/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/05/22/20171005221931-hoang-thuy-linh-2.jpg"
+            },
+            {
+                "title": "Tố Hoa ẵm ''mưa'' giải thưởng đêm chung kết Sao Mai 2017",
+                "description": "Với phần trình bày xuất sắc, Đỗ Tố Hoa là thí sinh nổi trội và ẵm 3 giải trong đêm chung kết Sao Mai 2017. Nữ thí sinh được cả thanh lẫn sắc hứa hẹn sẽ là nhân tố đầy triển vọng trong làng ca nhạc Việt trong tương lai",
+                "link": "http://vietnamnet.vn/vn/giai-tri/nhac/to-hoa-am-mua-giai-thuong-dem-chung-ket-sao-mai-2017-403335.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/01/20171008011351-tohoa3.jpg"
+            },
+            {
+                "title": "‘Nổi da gà’ với giọng hát y hệt Hồ Ngọc Hà của hotboy lai",
+                "description": "Ở tập 1 Giọng ải giọng ai mùa 2, giọng ca biến hóa khôn lường, lúc trầm lúc cao vút, giống hệt Hồ Ngọc Hà của chàng trai lai 3 dòng máu đã khiến ban giám khảo và khán giả ngơ ngác",
+                "link": "http://vietnamnet.vn/vn/giai-tri/truyen-hinh/noi-da-ga-voi-giong-hat-y-het-ho-ngoc-ha-cua-hotboy-lai-403322.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/10/20171008102521-3.jpg"
+            },
+            {
+                "title": "Lại Văn Sâm bỏ qua sĩ diện vì siêu đầu bếp nhí",
+                "description": "&#160;Dù là người giữ sĩ diện, Lại Văn Sâm không thể cưỡng nổi trước món ăn hấp dẫn của siêu đầu bếp nhí 7 tuổi đến từ Ấn Độ và ăn ngấu nghiến trên sóng truyền hình",
+                "link": "http://vietnamnet.vn/vn/giai-tri/truyen-hinh/lai-van-sam-bo-qua-si-dien-vi-sieu-dau-bep-nhi-403324.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/07/21/20171007214810-ava.jpg"
+            },
+            {
+                "title": "MC Hạnh Phúc phải nhập viện trước khi lên sóng trực tiếp",
+                "description": "Tin tức sao Việt ngày 8/10: MC Hạnh Phúc đăng tải dòng trạng thái chia sẻ tình trạng sức khỏe của mình trên trang cá nhân. Nam MC lo lắng vì anh phải nhập viện trước hôm dẫn chương trình trực tiếp.",
+                "link": "http://vietnamnet.vn/vn/giai-tri/the-gioi-sao/mc-hanh-phuc-phai-nhap-vien-truoc-khi-len-song-truc-tiep-403330.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/06/20171008064909-mc-hanh-phuc-19815-1439953640480.jpg"
+            },
+            {
+                "title": "Đặng Thu Thảo: Cô gái thuần nông, thợ trang điểm thành cô dâu tỷ phú",
+                "description": "Đặng Thu Thảo từng có gia cảnh khó khăn, bản thân bươn trải nhiều nghề. Nhưng 5 năm sau ngày đăng quang hoa hậu, cô đã trở thành \"đại gia của chính mình\" và là dâu con nhà tỷ phú",
+                "link": "http://vietnamnet.vn/vn/giai-tri/the-gioi-sao/dang-thu-thao-co-gai-thuan-nong-tho-trang-diem-thanh-co-dau-ty-phu-403315.html",
+                "pubDate": "07/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/07/20/20171007204530-hoa-hau-dang-thu-thao-dep-khong-tuong-trong-tiec-cuoi-1.jpg"
+            },
+            {
+                "title": "Phương Thanh, Siu Black nối lại tình xưa",
+                "description": "Đã từng tuyên bố 'không ở bên Siu Black' nữa sau khi bị cho là \"ăn chặn tiền\" &#160;thế nhưng Phương Thanh lại vô cùng tình cảm bên hoạ mi núi rừng trong show ca nhạc của ca sĩ Quang Hà.",
+                "link": "http://vietnamnet.vn/vn/giai-tri/nhac/phuong-thanh-siu-black-noi-lai-tinh-xua-403334.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/07/20171008065922-siu-black.jpg"
+            },
+            {
+                "title": "Huyền My diện đầm xẻ đùi vàng rực khoe chân dài miên man",
+                "description": "Huyền My diện bộ đầm xẻ vàng rực, vô cùng nổi bật và xinh đẹp.",
+                "link": "http://vietnamnet.vn/vn/giai-tri/thoi-trang/huyen-my-dien-dam-xe-dui-vang-ruc-khoe-chan-dai-mien-man-403356.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/08/20171008085543-avahuyenmy.jpg"
+            },
+            {
+                "title": "Xúc động thí sinh Giọng hát Việt nhí hát về trẻ ung thư",
+                "description": "Học trò đội Hương Tràm - Tiên Cookie lấy nước mắt của không ít người xem khi cùng mang đến ca khúc cảm động viết về trẻ em bị ung thư",
+                "link": "http://vietnamnet.vn/vn/giai-tri/nhac/xuc-dong-thi-sinh-giong-hat-viet-nhi-hat-ve-tre-ung-thu-403336.html",
+                "pubDate": "08/10/2017 (GMT+7)",
+                "image": "http://imgs.vietnamnet.vn/Images/2017/10/08/01/20171008012554-tvkavatar.jpg"
+            }
+        ];
+        ds = new ListView.DataSource({rowHasChanged: (r1, r2) => r1 !== r2});
+        this.state = {
+            dataSource: ds.cloneWithRows(data)
+        };
+    }
+
+    renderGrid(data) {
+        return (
+            <View style={styles.containerItem}>
+                <Image
+                    source={{uri: data.image}}
+                    style={styles.imgArticle}/>
+                <Text style={styles.titleArticle}>{data.title}</Text>
+            </View>
+        );
+    }
+
+    render() {
+        return (
+            <View style={styles.container}>
+                <ListView
+                    dataSource={this.state.dataSource}
+                    renderRow={this.renderGrid.bind(this)}
+                    pageSize={data.length}
+                    contentContainerStyle={styles.containerListView}/>
+            </View>
+        );
+    }
+}
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1
+    },
+    containerListView: {
+        flexDirection: 'row',
+        flexWrap: 'wrap'
+    },
+    containerItem: {
+        height: height / 3.5,
+        width: width / 2.2,
+        borderColor: 'red'
+    },
+    imgArticle: {
+        width: width / 2.5,
+        height: height / 5,
+        resizeMode: 'contain'
+    },
+    titleArticle: {
+        color: 'red',
+        fontSize: 14
+    },
+    descArticle: {
+        fontSize: 11
+    }
+});
+```
