@@ -392,3 +392,17 @@ const styles = StyleSheet.create({
     }
 });
 ```
+### React Native Lifecycle
+1. Mounting
++ constructor(props)
++ componentWillMount()
++ render()
++ componentDidMount()
+2. Updating
++ componentWillReceiveProps(nextProps): Kiểm tra props mới xem có sự thay đổi gì không, rồi làm cái gì đó
++ shouldComponentUpdate(nextProps, nextState): Ham này trả về giá trị true hoặc false.Nếu là flase thì: componentWillUpdate, render, componentDidUpdate không được chạy.
++ componentWillUpdate(nextProps, nextState)
++ render()
++ componentDidUpdate(PrevProps, prevState)
+3. UnMounting
++ componentWillUnmount(): Chạy cuối cùng
