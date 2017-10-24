@@ -406,3 +406,55 @@ const styles = StyleSheet.create({
 + componentDidUpdate(PrevProps, prevState)
 3. UnMounting
 + componentWillUnmount(): Chạy cuối cùng
+
+### React FameLayout
+```
+import React, { Component } from 'react';
+import { AppRegistry, StyleSheet, Text, View } from 'react-native';
+
+export default class SampleApp extends Component{
+  render(){
+    return (
+      <View style={styles.container}>
+                <Text style={styles.topLeft}> Top-Left</Text>
+                <Text style={styles.topRight}> Top-Right</Text>
+        <Text>Center</Text>
+        <Text style={styles.bottomLeft}> Bottom-Left</Text>
+        <Text style={styles.bottomRight}> Bottom-Right</Text>
+      </View>
+    )};
+};
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#F5FCFF',
+    marginTop: 24
+  },
+  topLeft:{
+    position: 'absolute',
+    left: 0,
+    top: 0
+  },
+    topRight:{
+    position: 'absolute',
+    right: 0,
+    top: 0
+  },
+    bottomLeft:{
+    position: 'absolute',
+    left: 0,
+    bottom: 0
+  },
+    bottomRight:{
+    position: 'absolute',
+     right: 0,
+    bottom: 0
+  }
+});
+
+// skip this line if using Create React Native App
+AppRegistry.registerComponent('AwesomeProject', () => SampleApp);
+```
