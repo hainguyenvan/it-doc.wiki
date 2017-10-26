@@ -458,3 +458,6 @@ const styles = StyleSheet.create({
 // skip this line if using Create React Native App
 AppRegistry.registerComponent('AwesomeProject', () => SampleApp);
 ```
+### Radio Button
++ Ref
+https://github.com/thegamenicorus/react-native-flexi-radio-button
