@@ -460,4 +460,4 @@ AppRegistry.registerComponent('AwesomeProject', () => SampleApp);
 ```
 ### Radio Button
 + Ref
-https://github.com/thegamenicorus/react-native-flexi-radio-button
+https://www.npmjs.com/package/react-native-simple-radio-button
