@@ -144,6 +144,9 @@ docker build -t docker-whale .
 + **ADD** và **COPY** copy file từ máy thật vào máy ảo 
 + **VOLUME** copy data từ máy ảo ra máy thật khi nào chạy thì loat data từ máy thật 
 
+## Hướng dẫn tạo một web với docker
++ https://www.linkedin.com/pulse/serve-static-files-from-docker-via-nginx-basic-example-arun-kumar/
+
 
 
 
