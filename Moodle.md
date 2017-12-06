@@ -1,56 +1,61 @@
 ### 1, Open up Terminal and install the following;
 ```
-sudo apt-get update
-sudo apt-get install apache2 mysql-client mysql-server php7.0 libapache2-mod-php7.0
+$ sudo apt-get update
+$ sudo apt-get install apache2 mysql-client mysql-server php7.0 libapache2-mod-php7.0
 ```
 
 ## 2, Install additinal software
 ```
-sudo apt-get install graphviz aspell php7.0-pspell php7.0-curl php7.0-gd php7.0-intl php7.0-mysql php7.0-xml php7.0-xmlrpc php7.0-ldap php7.0-zip
+$ sudo apt-get install graphviz aspell php7.0-pspell php7.0-curl php7.0-gd php7.0-intl php7.0-mysql php7.0-xml php7.0-xmlrpc php7.0-ldap php7.0-zip
 ```
 
 + **Restart Apache so that the modules are loaded correctly**
 ```
-sudo service apache2 restart
+$ sudo service apache2 restart
 ```
 
 + **We will be using Git install/update**
 ```
-sudo apt-get install git
+$ sudo apt-get install git
 ```
 
 ## 3, Download Moodle
 + Install the following
 ```
-cd /opt
-sudo git clone git://git.moodle.org/moodle.git
-cd moodle
+$ cd /opt
+$ sudo git clone git://git.moodle.org/moodle.git
+$ cd moodle
 ```
 + Retrieve a list of each branch available
 ```
-sudo git branch -a
+$ sudo git branch -a
 ```
 + Tell git which branch to track or use
 ```
-sudo git branch --track MOODLE_31_STABLE origin/MOODLE_31_STABLE
+$ sudo git branch --track MOODLE_31_STABLE origin/MOODLE_31_STABLE
 ```
 + Finally, Check out the Moodle version specified
 ```
-sudo git checkout MOODLE_31_STABLE
+$ sudo git checkout MOODLE_31_STABLE
 ```
 ## 4, Copy local repository to /var/www/html/
 + Install the following
 ```
-sudo cp -R /opt/moodle /var/www/html/
-sudo mkdir /var/moodledata
-sudo chown -R www-data /var/moodledata
-sudo chmod -R 777 /var/moodledata
-sudo chmod -R 0755 /var/www/html/moodle
+$ sudo cp -R /opt/moodle /var/www/html/
+$ sudo mkdir /var/moodledata
+$ sudo chown -R www-data /var/moodledata
+$ sudo chmod -R 777 /var/moodledata
+$ sudo chmod -R 0755 /var/www/html/moodle
+$ sudo chmod -R 777 /var/www/html/moodle
+```
++ After you have ran the installer and you have moodle setup, you NEED to revert permissions so that it is no longer writable using the below command.
+```
+$ sudo chmod -R 0755 /var/www/html/moodle
 ```
 
 ## 5, Setup MySQL Server
 ```
-sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
+$ sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 + Scroll down to the [mysqld] section and under Basic Settings add the following line under the last statement. if you want to add you have to press the "insert" button on your keyboard. this is usually above the "delete" button. this allows you to add some text.
 ```
