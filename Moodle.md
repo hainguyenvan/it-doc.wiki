@@ -1,10 +1,10 @@
-### 1, Open up Terminal and install the following;
+### 1. Open up Terminal and install the following;
 ```
 $ sudo apt-get update
 $ sudo apt-get install apache2 mysql-client mysql-server php7.0 libapache2-mod-php7.0
 ```
 
-## 2, Install additinal software
+## 2. Install additinal software
 ```
 $ sudo apt-get install graphviz aspell php7.0-pspell php7.0-curl php7.0-gd php7.0-intl php7.0-mysql php7.0-xml php7.0-xmlrpc php7.0-ldap php7.0-zip
 ```
@@ -19,7 +19,7 @@ $ sudo service apache2 restart
 $ sudo apt-get install git
 ```
 
-## 3, Download Moodle
+## 3. Download Moodle
 + Install the following
 ```
 $ cd /opt
@@ -53,7 +53,7 @@ $ sudo chmod -R 777 /var/www/html/moodle
 $ sudo chmod -R 0755 /var/www/html/moodle
 ```
 
-## 5, Setup MySQL Server
+## 5. Setup MySQL Server
 ```
 $ sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
@@ -82,7 +82,7 @@ mysql>GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,CREATE TEMPORARY TABLES,DROP,INDE
 mysql>quit;
 ```
 
-## 6, References
+## 6. References
 + https://docs.moodle.org/31/en/Step-by-step_Installation_Guide_for_Ubuntu
 
 ## Note
@@ -96,5 +96,17 @@ enter username (manual authentication only)
 Enter new password
 : **********
 Password changed
+```
+
+## 7. Error
++ Installing the optional MBSTRING library is highly recommended in order to improve site performance, particularly if your site is supporting non-Latin languages.
+```
+$ sudo apt-get install php-mbstring
+$ sudo service apache2 restart
+```
++ Installing the optional SOAP extension is useful for web services and some plugins.
+```
+$ sudo apt-get install php-soap
+$ sudo service apache2 restart
 ```
 
