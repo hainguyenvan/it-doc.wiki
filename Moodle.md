@@ -121,4 +121,15 @@ $ sudo apt-get install graphviz aspell php5-pspell php5-curl php5-gd php5-intl p
 $ sudo service apache2 restart
 $ sudo apt-get install git-core
 ```
+## Download Moodle
+```
+$ cd /opt
+$ sudo git clone git://git.moodle.org/moodle.git
+$ cd moodle
+$ sudo git branch -a
+$ sudo git branch --track MOODLE_31_STABLE origin/MOODLE_31_STABLE
+$ sudo git checkout MOODLE_31_STABLE
+```
+## Copy local repository to /var/www/html/
+
 
