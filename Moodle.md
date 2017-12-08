@@ -112,10 +112,13 @@ $ sudo service apache2 restart
 ```
 
 # 14.04
-## Follows commands
+## Install Apache/MySQL/PHP
 ```
 $ sudo apt-get install vim
 $ sudo apt-get update
 $ sudo apt-get install apache2 mysql-client mysql-server php5
+$ sudo apt-get install graphviz aspell php5-pspell php5-curl php5-gd php5-intl php5-mysql php5-xmlrpc php5-ldap clamav
+$ sudo service apache2 restart
+$ sudo apt-get install git-core
 ```
 
