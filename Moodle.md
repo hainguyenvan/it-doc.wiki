@@ -112,5 +112,10 @@ $ sudo service apache2 restart
 ```
 
 # 14.04
-
+## Follows commands
+```
+$ sudo apt-get install vim
+$ sudo apt-get update
+$ sudo apt-get install apache2 mysql-client mysql-server php5
+```
 
