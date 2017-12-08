@@ -131,5 +131,20 @@ $ sudo git branch --track MOODLE_31_STABLE origin/MOODLE_31_STABLE
 $ sudo git checkout MOODLE_31_STABLE
 ```
 ## Copy local repository to /var/www/html/
+```
+$ sudo cp -R /opt/moodle /var/www/html/
+$ sudo mkdir /var/moodledata
+$ sudo chown -R www-data /var/moodledata
+$ sudo chmod -R 777 /var/moodledata
+$ sudo chmod -R 0755 /var/www/html/moodle
+```
+## Setup MySQL Server
+```
+$ sudo vi /etc/mysql/my.cnf
+default_storage_engine = innodb
+innodb_file_per_table = 1
+innodb_file_format = Barracuda
+$ sudo service mysql restart
+```
 
 
