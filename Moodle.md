@@ -148,3 +148,6 @@ $ sudo service mysql restart
 ```
 ## Setup Data Base
 
+## Ref
++ https://docs.moodle.org/29/en/Step-by-step_Installation_Guide_for_Ubuntu
+
