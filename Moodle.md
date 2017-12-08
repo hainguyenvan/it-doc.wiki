@@ -146,5 +146,5 @@ innodb_file_per_table = 1
 innodb_file_format = Barracuda
 $ sudo service mysql restart
 ```
-
+## Setup Data Base
 
