@@ -1,4 +1,5 @@
-### 1. Open up Terminal and install the following;
+# Ubuntu 16.04
+### 1. Open up Terminal and install the following
 ```
 $ sudo apt-get update
 $ sudo apt-get install apache2 mysql-client mysql-server php7.0 libapache2-mod-php7.0
@@ -109,4 +110,7 @@ $ sudo service apache2 restart
 $ sudo apt-get install php-soap
 $ sudo service apache2 restart
 ```
+
+# 14.04
+
 
