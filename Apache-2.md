@@ -48,9 +48,9 @@ Save the configuration file.
 **Installing Apache**
 Run Command Prompt as Administrator
 Navigate to the Apache bin folder
-Type in "cd \apache\bin" and then press Enter
-Type in "httpd -k install" to install the Apache service
-Type in "httpd -k start" to start the Apache Server
-Type in "httpd -k shutdown" to stop the Apache Server
++ Type in "cd \apache\bin" and then press Enter
++ Type in "httpd -k install" to install the Apache service
++ Type in "httpd -k start" to start the Apache Server
++ Type in "httpd -k shutdown" to stop the Apache Server
 ### Ref
 + https://howtoinstallprograms.blogspot.com/2016/03/how-to-install-apache-on-windows-10.html
