@@ -52,5 +52,7 @@ Navigate to the Apache bin folder
 + Type in "httpd -k install" to install the Apache service
 + Type in "httpd -k start" to start the Apache Server
 + Type in "httpd -k shutdown" to stop the Apache Server
+**Deploy web page**
+
 ### Ref
 + https://howtoinstallprograms.blogspot.com/2016/03/how-to-install-apache-on-windows-10.html
