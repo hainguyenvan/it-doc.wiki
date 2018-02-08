@@ -64,5 +64,11 @@ sudo apt-get purge icedtea-* openjdk-*
 + Mảng trong Java: Mảng là đối tượng lưu trữ nhiều biến với chung một kiểu dữ liệu
 + Java Enums: Các biến trong danh sách được liệt kê gọi là enums
 
+### 5. Change Java
++ Run command
+```
+$ sudo update-alternatives --config java
+```
+
 
 
