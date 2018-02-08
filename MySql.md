@@ -18,3 +18,5 @@ quit;
 $ sudo /etc/init.d/mysql stop
 $ sudo /etc/init.d/mysql start
 ```
++ Ref
+http://rricketts.com/reset-root-password-mysql-5-7-ubuntu-16-04-lts/
