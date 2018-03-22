@@ -45,5 +45,13 @@ $ git push -f origin BRANCH_NAME
 ```
 git reset HEAD~
 ```
+#### Create patch
+```
+$ git diff HEAD [File_Name]
+```
+#### Apply patch
+```
+$ git applly [File_Name]
+```
 
 
