@@ -3,6 +3,9 @@
 + Install PHP
 + Install Mysql
 
+### Fix error Wordpress did infinite 301 redirect loop
++ http://www.violato.net/blog/php/88-wordpress-did-infinite-301-redirect-loop
+
 ### Ref
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-lamp-on-ubuntu-16-04
 
