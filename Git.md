@@ -48,6 +48,8 @@ git reset HEAD~
 #### Create patch
 ```
 $ git diff HEAD [File_Name]
+or
+$ git diff > mypatch.patch
 ```
 #### Apply patch
 ```
