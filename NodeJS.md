@@ -140,6 +140,16 @@ assert.equal({a: {b: 1}}, {a: {b: 1}});
 + http://www.tutorialspoint.com/nodejs
 
 ### CentOS 7
+* Install nodejs
+```
+# curl -sL https://rpm.nodesource.com/setup_8.x | bash -
+# yum install nodejs
+```
+* Check version nodejs
+```
+# nodejs -v
+# npm -v
+```
 * Uninstall nodejs
 ```
 # yum remove -y nodejs
