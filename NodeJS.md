@@ -138,3 +138,9 @@ assert.equal({a: {b: 1}}, {a: {b: 1}});
 
 ### Tham khảo
 + http://www.tutorialspoint.com/nodejs
+
+### CentOS 7
+* Uninstall nodejs
+```
+# yum remove -y nodejs
+```
