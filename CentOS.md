@@ -31,4 +31,9 @@ $ scp <localfile>username@tohostname:<remotefile>
 #### Cấu hình mạng với CentOS 7
 + http://www.krizna.com/centos/setup-network-centos-7/
 
+#### Grep port in CentOS
+```
+netstat -anp | grep 834
+```
+
 
