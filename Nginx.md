@@ -9,7 +9,7 @@ sudo systemctl restart nginx
 server {
     listen 80;
 
-    server_name mail.landber.com;
+    server_name domain.com;
 
     location / {
         proxy_pass http://localhost:8001;
