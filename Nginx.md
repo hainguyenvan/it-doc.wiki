@@ -22,3 +22,9 @@ server {
 }
 
 ```
+### Fix bug error SELinux is preventing the connection as there is no policy allowing the connection.
+```
+# setsebool -P httpd_can_network_connect true
+# systemctl restart nginx
+```
+* https://unix.stackexchange.com/questions/196907/proxy-nginx-shows-a-bad-gateway-error
