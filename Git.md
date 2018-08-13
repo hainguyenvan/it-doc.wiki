@@ -66,6 +66,14 @@ $ git tag
 or
 $ git tag -l "v1.8.5*"
 ```
+* Tạo tag
+```
+$ git tag -a v1.1 -m "my version v1.1"
+```
+* Sharing Tags
+```
+$ git push origin v1.1
+```
 
 
 
