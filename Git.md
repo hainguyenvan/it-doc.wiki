@@ -55,5 +55,10 @@ $ git diff > mypatch.patch
 ```
 $ git applly [File_Name]
 ```
+#### Reset những file đã add
+```
+$ git reset HEAD FILE-NAME
+```
+
 
 
