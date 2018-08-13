@@ -75,6 +75,21 @@ $ git tag -a v1.1 -m "my version v1.1"
 ```
 $ git push origin v1.1
 ```
+#### Branch
+* Create a new branch
+```
+$ git branch NAME-BRANCH
+```
+* Hiển thị danh sách các branch
+```
+$ git branch -l
+```
+* Xóa một branch
+```
+$ git branch -d NAME-BRANCH
+or
+$ git push origin --delete BRANCH-NAME
+```
 
 
 
