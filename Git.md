@@ -59,6 +59,13 @@ $ git applly [File_Name]
 ```
 $ git reset HEAD FILE-NAME
 ```
+#### Tag
+* Hiển thị list tag
+```
+$ git tag
+or
+$ git tag -l "v1.8.5*"
+```
 
 
 
