@@ -60,6 +60,7 @@ $ git applly [File_Name]
 $ git reset HEAD FILE-NAME
 ```
 #### Tag
+* Tag có thể hiểu như là đánh version cho một phiên bản code
 * Hiển thị list tag
 ```
 $ git tag
