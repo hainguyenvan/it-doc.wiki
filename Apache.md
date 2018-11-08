@@ -15,4 +15,9 @@
     </Location>
 </VirtualHost>
 ```
-* apachectl restart 
+* apachectl restart
+## Cấu hình ngx-admin với apache2
+* Edit file package.json
+```
+ "start": "ng serve --host 0.0.0.0 --disableHostCheck"
+```
