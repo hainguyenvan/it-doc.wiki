@@ -15,7 +15,10 @@
     </Location>
 </VirtualHost>
 ```
-* apachectl restart
+* Restart apache
+```
+apachectl restart
+```
 ## Cấu hình ngx-admin với apache2
 * Edit file package.json
 ```
