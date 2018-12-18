@@ -25,7 +25,7 @@
 * Công cụ để test: https://portswigger.net/burp/communitydownload
 
 ## 5. Các lỗi bảo mật hay gặp
-1. Injection
+### 1. Injection
 * **Bypass**: Đây là một lỗi phổ biến hay gặp nhất. Hacker sẽ làm giả một request form và sau đó gửi lên cho server
 * **Lộ thông tin của server**: Phiên bản web server, phiên bản php version
 
