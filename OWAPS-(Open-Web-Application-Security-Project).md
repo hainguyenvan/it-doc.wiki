@@ -28,7 +28,21 @@
 ### 1. Injection
 * **Bypass**: Đây là một lỗi phổ biến hay gặp nhất. Hacker sẽ làm giả một request form và sau đó gửi lên cho server
 * **Lộ thông tin của server**: Phiên bản web server, phiên bản php version
-### 2. 
+### 2. Broken Authentication
+* Hệ thống cần giới hạn số lần cho phép đăng nhập sai thông tin (thông thường thì là 10-15 lần đăng nhập)
+* Mật khẩu đặt quá yếu (Yêu cầu cần chứa các ký tự đặc biệt)
+* Mật khẩu lên được mã hóa ở trong cở sở dữ liệu (kiểm tra bằng cách truy vấn trong cơ sơ dữ liệu)
+* Session ID or Token không nên được hiển thị trên URL (các thông tin nhạy cảm thì không lên hiển thị trên URL)
+* Session ID ở các phiên làm việc khác nhau thì không được trùng nhau
+* Sau khi logout thì phải xóa session ở cả server và client
+* Session ID không được quá ngắn
+* Mật khẩu không nên lưu ở dạng clear text
+* Khi thay đổi mật thì mật khẩu mới không được trùng với mật khẩu cũ
+* Khi trả về kết quả đăng nhập failure thì không nên hiển thị chi tiết sai ở phần nào (Chỉ nên dùng những thông báo ở mức chung nhất: Email/Password không đúng)
+
+##### Tham khảo
+* https://www.evernote.com/client/snv?noteGuid=97beec30-5b53-4178-a047-1f5aa207291b&noteKey=6f04a2a4619358e6&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs413%2Fsh%2F97beec30-5b53-4178-a047-1f5aa207291b%2F6f04a2a4619358e6&title=Broken%2BAuthentication
+
 
 ## 6. LAB
 ### 1. Lab01 - Cách report một risk
