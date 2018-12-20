@@ -39,6 +39,17 @@
 * Mật khẩu không nên lưu ở dạng clear text
 * Khi thay đổi mật thì mật khẩu mới không được trùng với mật khẩu cũ
 * Khi trả về kết quả đăng nhập failure thì không nên hiển thị chi tiết sai ở phần nào (Chỉ nên dùng những thông báo ở mức chung nhất: Email/Password không đúng)
+### 3. SQL Injection
+* Đối với test case này thì sẽ chỉ cần test để biết có Inject được SQL vào hay không.
+```
+Thêm 1'
+```
+* Nếu dùng GET thì có thể inject trực tiếp trên URL
+* Nếu dùng POST thì inject ở mức request
+* Danh sách các mật khẩu hay dùng: https://github.com/hainguyenvan/SecLists
+* Danh sách các ký tự đặc biệt:https://drive.google.com/file/d/1T85EYh0MaRzhk9T8AwUnS0Vx8rKCxdZ8/view?usp=sharing
+##### Tham khảo
+* https://sangbui.com/blind-sql-injection-at-testphp-vulnweb-com/
 
 ##### Tham khảo
 * https://www.evernote.com/client/snv?noteGuid=97beec30-5b53-4178-a047-1f5aa207291b&noteKey=6f04a2a4619358e6&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs413%2Fsh%2F97beec30-5b53-4178-a047-1f5aa207291b%2F6f04a2a4619358e6&title=Broken%2BAuthentication
