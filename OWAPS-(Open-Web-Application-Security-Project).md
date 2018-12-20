@@ -28,6 +28,7 @@
 ### 1. Injection
 * **Bypass**: Đây là một lỗi phổ biến hay gặp nhất. Hacker sẽ làm giả một request form và sau đó gửi lên cho server
 * **Lộ thông tin của server**: Phiên bản web server, phiên bản php version
+### 2. 
 
 ## 6. LAB
 ### 1. Lab01 - Cách report một risk
