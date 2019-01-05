@@ -30,4 +30,15 @@
 * Mẫu thiết kế này gồm 2 thành phần là: master và slaves. Thành phần master là thành phần phân tán và nó làm việc với các slave components và kết quả sẽ trả về cho một slave
 * Usage
   * Được sử dụng nhiều trong database replication, master database đóng vai trò cao nhất, và các slave sẽ đồng bộ nó.
-  * 
+
+## 4/ Pipe-filter pattern
+* Mẫu thiết kế  này sử dụng cho qúa trình stream data. Có thể hiểu mẫu thiết kế này như một đường ống và dữ liệu sẽ đi qua các bộ filter
+* Usage
+  * Compilers: Là thành phần sẽ filter, parsing, semantic analysis, and sinh ra code
+  * Dữ liệu sẽ đi qua các bộ filter
+
+## 5/ Broker pattern
+* Mẫu thiết kế  này sử  dụng để tách các thành phần của hệ thống, các thành phần của hệ thống tương tác với nhau qua các services dẫn đường
+
+## Tham khảo
+* https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013
