@@ -33,3 +33,8 @@ cgi.fix_pathinfo=0
 ```
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 ```
+* Check version of composer
+```
+composer -V
+```
+* Setup project example
