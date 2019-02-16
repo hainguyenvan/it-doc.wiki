@@ -1,7 +1,7 @@
 ## Add config
 *  wp-config.php
 ```
-define('FSMETHOD', 'direct');
+define('FS_METHOD', 'direct');
 ```
 ## Set permision
 ```
