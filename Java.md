@@ -38,6 +38,13 @@ echo $JAVA_HOME
 sudo apt-get purge openjdk*
 sudo apt-get purge icedtea-* openjdk-*
 ```
+
+### Cài đặt Java 8
+* Run command
+```
+sudo apt install openjdk-8-jdk
+```
+
 ### 4. Java 101
 #### 1. Cú pháp Java
 + Đối tượng: Đối tượng có trạng thái và hành vi
