@@ -149,6 +149,10 @@ docker-compose build --no-cache
 ```
 docker-compose up
 ```
+* Rebuild docker container
+```
+# docker-compose up --force-recreate --build
+```
 
 ### 6.Tham khảo
 + http://blog.appconus.com/2016/04/17/docker-cho-nguoi-moi-bat-dau-p2/
