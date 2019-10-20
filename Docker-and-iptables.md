@@ -25,5 +25,13 @@
 ```
 # iptables -I DOCKER-USER -m iprange -i ext_if ! --src-range 192.168.1.1-192.168.1.3 -j DROP
 ```
+* DROP by IP
+```
+# iptables -I DOCKER -d 172.18.0.3 -j DROP
+```
+* DROP request loại trừ một số request đến từ các ip
+```
+# iptables -I DOCKER -d 172.18.0.3 -i ext_if ! -s 192.168.100.7 -j DROP
+```
 ## Refs
 * https://docs.docker.com/network/iptables/
